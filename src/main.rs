@@ -199,9 +199,20 @@ impl SatApp {
                 .downsample(Decimation::MinMax)
                 .legend(LegendPosition::TopRight),
         };
-        let plot_key = match kind {
+        // Damascene persists a plot's pan/zoom view by node id, and X never
+        // re-fits to growing data (follow-tail is future work in
+        // PLOT2D_PLAN.md). While the solver is producing samples, vary the
+        // key with the step counter so every frame re-seeds a fresh
+        // auto-fit; once halted (or paused) the key goes stable and the
+        // plot becomes zoomable/pannable.
+        let base = match kind {
             PanelKind::Cdcl => "plot-cdcl",
             PanelKind::WalkSat => "plot-walksat",
+        };
+        let plot_key = if snap.status == PanelStatus::Running {
+            format!("{base}@{}", snap.steps)
+        } else {
+            base.to_string()
         };
 
         card([
@@ -254,23 +265,28 @@ impl App for SatApp {
                     .caption()
                     .muted(),
                 spacer(),
+                button("Step").key("step").secondary(),
+                button("Rerun").key("rerun").secondary(),
+                button("New instance").key("reseed").primary(),
+            ])
+            .gap(tokens::SPACE_3),
+            row([
                 text("ratio").caption().muted(),
                 tabs_list(
                     "ratio",
                     &self.ratio,
                     [("3.0", "easy"), ("4.26", "critical"), ("5.2", "unsat")],
                 ),
+                spacer(),
                 text("steps/s").caption().muted(),
                 tabs_list(
                     "speed",
                     &self.speed,
                     [("0", "0"), ("2", "2"), ("20", "20"), ("500", "500"), ("max", "∞")],
                 ),
-                button("Step").key("step").secondary(),
-                button("Rerun").key("rerun").secondary(),
-                button("New instance").key("reseed").primary(),
             ])
-            .gap(tokens::SPACE_3),
+            .gap(tokens::SPACE_3)
+            .align(Align::Center),
             row([self.panel(PanelKind::Cdcl), self.panel(PanelKind::WalkSat)])
                 .gap(tokens::SPACE_4)
                 .height(Size::Fill(1.0)),
