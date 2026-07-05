@@ -1,0 +1,402 @@
+root kind=Group rect=(0,0,1560,960) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:250
+  root.group.0 kind=Group rect=(0,0,1560,960) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:250
+    root.group.0.group.0 kind=Group rect=(16,16,1528,40) size=(Fill(1.0),Hug) source=src/main.rs:251
+      root.group.0.group.0.heading.0 kind=Heading rect=(16,28,123,16) size=(Hug,Hug) text="SAT playground" text_role=title text_color=foreground source=src/main.rs:252
+      root.group.0.group.0.text.1 kind=Text rect=(151,28,172,16) size=(Hug,Hug) text="150 vars · 639 clauses · seed 1" text_role=caption text_color=muted-foreground source=src/main.rs:253
+      root.group.0.group.0.spacer.2 kind=Spacer rect=(335,36,279,0) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:256
+      root.group.0.group.0.text.3 kind=Text rect=(626,28,25,16) size=(Hug,Hug) text="ratio" text_role=caption text_color=muted-foreground source=src/main.rs:257
+      root.group.0.group.0.tabs_list.4 kind=tabs_list rect=(663,16,279,40) size=(Fill(1.0),Hug) fill=muted source=src/main.rs:258
+        root.group.0.group.0.tabs_list.4.tab_trigger[ratio:tab:3.0] kind=tab_trigger rect=(667,20,88,32) size=(Fill(1.0),Fixed(32.0)) text="easy" text_role=label text_align=Center text_color=muted-foreground source=src/main.rs:258
+        root.group.0.group.0.tabs_list.4.tab_trigger[ratio:tab:4.26] kind=tab_trigger rect=(759,20,88,32) size=(Fill(1.0),Fixed(32.0)) surface_role=current text="critical" text_role=label text_align=Center fill=accent text_color=accent-foreground source=src/main.rs:258
+        root.group.0.group.0.tabs_list.4.tab_trigger[ratio:tab:5.2] kind=tab_trigger rect=(850,20,88,32) size=(Fill(1.0),Fixed(32.0)) text="unsat" text_role=label text_align=Center text_color=muted-foreground source=src/main.rs:258
+      root.group.0.group.0.text.5 kind=Text rect=(954,28,41,16) size=(Hug,Hug) text="steps/s" text_role=caption text_color=muted-foreground source=src/main.rs:263
+      root.group.0.group.0.tabs_list.6 kind=tabs_list rect=(1007,16,279,40) size=(Fill(1.0),Hug) fill=muted source=src/main.rs:264
+        root.group.0.group.0.tabs_list.6.tab_trigger[speed:tab:0] kind=tab_trigger rect=(1011,20,51,32) size=(Fill(1.0),Fixed(32.0)) text="0" text_role=label text_align=Center text_color=muted-foreground source=src/main.rs:264
+        root.group.0.group.0.tabs_list.6.tab_trigger[speed:tab:2] kind=tab_trigger rect=(1066,20,51,32) size=(Fill(1.0),Fixed(32.0)) text="2" text_role=label text_align=Center text_color=muted-foreground source=src/main.rs:264
+        root.group.0.group.0.tabs_list.6.tab_trigger[speed:tab:20] kind=tab_trigger rect=(1121,20,51,32) size=(Fill(1.0),Fixed(32.0)) surface_role=current text="20" text_role=label text_align=Center fill=accent text_color=accent-foreground source=src/main.rs:264
+        root.group.0.group.0.tabs_list.6.tab_trigger[speed:tab:500] kind=tab_trigger rect=(1176,20,51,32) size=(Fill(1.0),Fixed(32.0)) text="500" text_role=label text_align=Center text_color=muted-foreground source=src/main.rs:264
+        root.group.0.group.0.tabs_list.6.tab_trigger[speed:tab:max] kind=tab_trigger rect=(1231,20,51,32) size=(Fill(1.0),Fixed(32.0)) text="∞" text_role=label text_align=Center text_color=muted-foreground source=src/main.rs:264
+      root.group.0.group.0.button[step] kind=button rect=(1298,20,51,32) size=(Hug,Fixed(32.0)) surface_role=raised text="Step" text_role=label text_align=Center fill=secondary text_color=secondary-foreground source=src/main.rs:269
+      root.group.0.group.0.button[rerun] kind=button rect=(1361,20,59,32) size=(Hug,Fixed(32.0)) surface_role=raised text="Rerun" text_role=label text_align=Center fill=secondary text_color=secondary-foreground source=src/main.rs:270
+      root.group.0.group.0.button[reseed] kind=button rect=(1432,20,112,32) size=(Hug,Fixed(32.0)) surface_role=raised text="New instance" text_role=label text_align=Center fill=primary text_color=primary-foreground source=src/main.rs:271
+    root.group.0.group.1 kind=Group rect=(16,72,1528,872) size=(Hug,Fill(1.0)) source=src/main.rs:274
+      root.group.0.group.1.card.0 kind=Card rect=(16,72,756,872) size=(Fill(1.0),Fill(1.0)) surface_role=panel fill=card source=src/main.rs:207
+        root.group.0.group.1.card.0.group.0 kind=Group rect=(16,72,756,96) size=(Fill(1.0),Hug) source=src/main.rs:208
+          root.group.0.group.1.card.0.group.0.group.0 kind=Group rect=(40,96,708,24) size=(Hug,Hug) source=src/main.rs:209
+            root.group.0.group.1.card.0.group.0.group.0.heading.0 kind=Heading rect=(40,96,146,24) size=(Hug,Hug) text="CDCL — deduction" text_role=title text_color=foreground source=src/main.rs:209
+            root.group.0.group.1.card.0.group.0.group.0.spacer.1 kind=Spacer rect=(186,108,506,0) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:209
+            root.group.0.group.1.card.0.group.0.group.0.badge.2 kind=Badge rect=(693,98,55,20) size=(Hug,Fixed(20.0)) text="solving" text_role=caption text_align=Center fill=info text_color=info source=src/main.rs:139
+          root.group.0.group.1.card.0.group.0.text.1 kind=Text rect=(40,128,708,16) size=(Hug,Hug) text="blue true · red false · bright = near ro…" text_role=caption text_color=muted-foreground source=src/main.rs:210
+        root.group.0.group.1.card.0.group.1 kind=Group rect=(16,168,756,776) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:212
+          root.group.0.group.1.card.0.group.1.group.0 kind=Group rect=(40,168,708,247) size=(Hug,Hug) source=src/main.rs:213
+            root.group.0.group.1.card.0.group.1.group.0.spacer.0 kind=Spacer rect=(40,168,168,247) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:213
+            root.group.0.group.1.card.0.group.1.group.0.group.1 kind=Group rect=(208,168,372,247) size=(Hug,Hug) source=src/main.rs:134
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.0 kind=Group rect=(208,168,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.0 kind=cell rect=(208,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.1 kind=cell rect=(233,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.2 kind=cell rect=(258,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.3 kind=cell rect=(283,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.4 kind=cell rect=(308,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.5 kind=cell rect=(333,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.6 kind=cell rect=(358,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.7 kind=cell rect=(383,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.8 kind=cell rect=(408,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.9 kind=cell rect=(433,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.10 kind=cell rect=(458,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.11 kind=cell rect=(483,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.12 kind=cell rect=(508,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.13 kind=cell rect=(533,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.0.cell.14 kind=cell rect=(558,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.1 kind=Group rect=(208,193,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.0 kind=cell rect=(208,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.1 kind=cell rect=(233,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.2 kind=cell rect=(258,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.3 kind=cell rect=(283,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.4 kind=cell rect=(308,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.5 kind=cell rect=(333,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.6 kind=cell rect=(358,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.7 kind=cell rect=(383,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.8 kind=cell rect=(408,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.9 kind=cell rect=(433,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.10 kind=cell rect=(458,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.11 kind=cell rect=(483,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.12 kind=cell rect=(508,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.13 kind=cell rect=(533,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.1.cell.14 kind=cell rect=(558,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(42,60,80,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.2 kind=Group rect=(208,218,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.0 kind=cell rect=(208,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.1 kind=cell rect=(233,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.2 kind=cell rect=(258,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.3 kind=cell rect=(283,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.4 kind=cell rect=(308,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.5 kind=cell rect=(333,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.6 kind=cell rect=(358,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.7 kind=cell rect=(383,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.8 kind=cell rect=(408,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.9 kind=cell rect=(433,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.10 kind=cell rect=(458,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.11 kind=cell rect=(483,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.12 kind=cell rect=(508,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.13 kind=cell rect=(533,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.2.cell.14 kind=cell rect=(558,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.3 kind=Group rect=(208,243,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.0 kind=cell rect=(208,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.1 kind=cell rect=(233,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.2 kind=cell rect=(258,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.3 kind=cell rect=(283,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.4 kind=cell rect=(308,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.5 kind=cell rect=(333,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.6 kind=cell rect=(358,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.7 kind=cell rect=(383,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.8 kind=cell rect=(408,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.9 kind=cell rect=(433,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.10 kind=cell rect=(458,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.11 kind=cell rect=(483,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.12 kind=cell rect=(508,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.13 kind=cell rect=(533,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.3.cell.14 kind=cell rect=(558,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.4 kind=Group rect=(208,268,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.0 kind=cell rect=(208,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.1 kind=cell rect=(233,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.2 kind=cell rect=(258,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.3 kind=cell rect=(283,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.4 kind=cell rect=(308,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.5 kind=cell rect=(333,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.6 kind=cell rect=(358,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.7 kind=cell rect=(383,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.8 kind=cell rect=(408,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.9 kind=cell rect=(433,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.10 kind=cell rect=(458,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.11 kind=cell rect=(483,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.12 kind=cell rect=(508,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.13 kind=cell rect=(533,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.4.cell.14 kind=cell rect=(558,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.5 kind=Group rect=(208,293,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.0 kind=cell rect=(208,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.1 kind=cell rect=(233,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.2 kind=cell rect=(258,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.3 kind=cell rect=(283,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.4 kind=cell rect=(308,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.5 kind=cell rect=(333,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.6 kind=cell rect=(358,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.7 kind=cell rect=(383,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.8 kind=cell rect=(408,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.9 kind=cell rect=(433,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.10 kind=cell rect=(458,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.11 kind=cell rect=(483,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.12 kind=cell rect=(508,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.13 kind=cell rect=(533,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.5.cell.14 kind=cell rect=(558,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.6 kind=Group rect=(208,318,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.0 kind=cell rect=(208,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.1 kind=cell rect=(233,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.2 kind=cell rect=(258,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.3 kind=cell rect=(283,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.4 kind=cell rect=(308,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.5 kind=cell rect=(333,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.6 kind=cell rect=(358,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.7 kind=cell rect=(383,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.8 kind=cell rect=(408,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.9 kind=cell rect=(433,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.10 kind=cell rect=(458,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.11 kind=cell rect=(483,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.12 kind=cell rect=(508,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.13 kind=cell rect=(533,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.6.cell.14 kind=cell rect=(558,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.7 kind=Group rect=(208,343,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.0 kind=cell rect=(208,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.1 kind=cell rect=(233,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.2 kind=cell rect=(258,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.3 kind=cell rect=(283,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.4 kind=cell rect=(308,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.5 kind=cell rect=(333,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.6 kind=cell rect=(358,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.7 kind=cell rect=(383,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.8 kind=cell rect=(408,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.9 kind=cell rect=(433,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.10 kind=cell rect=(458,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.11 kind=cell rect=(483,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.12 kind=cell rect=(508,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.13 kind=cell rect=(533,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.7.cell.14 kind=cell rect=(558,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.8 kind=Group rect=(208,368,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.0 kind=cell rect=(208,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.1 kind=cell rect=(233,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.2 kind=cell rect=(258,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.3 kind=cell rect=(283,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.4 kind=cell rect=(308,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.5 kind=cell rect=(333,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.6 kind=cell rect=(358,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.7 kind=cell rect=(383,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.8 kind=cell rect=(408,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.9 kind=cell rect=(433,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.10 kind=cell rect=(458,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.11 kind=cell rect=(483,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.12 kind=cell rect=(508,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.13 kind=cell rect=(533,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.8.cell.14 kind=cell rect=(558,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+              root.group.0.group.1.card.0.group.1.group.0.group.1.group.9 kind=Group rect=(208,393,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.0 kind=cell rect=(208,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.1 kind=cell rect=(233,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.2 kind=cell rect=(258,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.3 kind=cell rect=(283,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.4 kind=cell rect=(308,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(42,60,80,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.5 kind=cell rect=(333,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.6 kind=cell rect=(358,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.7 kind=cell rect=(383,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.8 kind=cell rect=(408,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.9 kind=cell rect=(433,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(38,38,36,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.10 kind=cell rect=(458,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(82,52,51,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.11 kind=cell rect=(483,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(105,61,59,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.12 kind=cell rect=(508,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(47,84,128,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.13 kind=cell rect=(533,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(49,96,152,255)
+                root.group.0.group.1.card.0.group.1.group.0.group.1.group.9.cell.14 kind=cell rect=(558,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(51,108,176,255)
+            root.group.0.group.1.card.0.group.1.group.0.spacer.2 kind=Spacer rect=(580,168,168,247) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:213
+          root.group.0.group.1.card.0.group.1.group.1 kind=Group rect=(40,427,708,20) size=(Hug,Hug) source=src/main.rs:146
+            root.group.0.group.1.card.0.group.1.group.1.group.0 kind=Group rect=(40,427,67,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.0.text.0 kind=Text rect=(40,427,54,20) size=(Hug,Hug) text="decisions" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.0.text.1 kind=Text rect=(98,427,9,20) size=(Hug,Hug) text="5" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.0.group.1.group.1.group.1 kind=Group rect=(123,427,87,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.1.text.0 kind=Text rect=(123,427,75,20) size=(Hug,Hug) text="propagations" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.1.text.1 kind=Text rect=(201,427,9,20) size=(Hug,Hug) text="2" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.0.group.1.group.1.group.2 kind=Group rect=(226,427,115,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.2.text.0 kind=Text rect=(226,427,84,20) size=(Hug,Hug) text="props/decision" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.2.text.1 kind=Text rect=(314,427,26,20) size=(Hug,Hug) text="0.4" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.0.group.1.group.1.group.3 kind=Group rect=(356,427,61,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.3.text.0 kind=Text rect=(356,427,48,20) size=(Hug,Hug) text="conflicts" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.3.text.1 kind=Text rect=(409,427,9,20) size=(Hug,Hug) text="0" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.0.group.1.group.1.group.4 kind=Group rect=(434,427,56,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.4.text.0 kind=Text rect=(434,427,43,20) size=(Hug,Hug) text="learned" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.4.text.1 kind=Text rect=(480,427,9,20) size=(Hug,Hug) text="0" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.0.group.1.group.1.group.5 kind=Group rect=(505,427,56,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.5.text.0 kind=Text rect=(505,427,43,20) size=(Hug,Hug) text="restarts" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.5.text.1 kind=Text rect=(552,427,9,20) size=(Hug,Hug) text="0" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.0.group.1.group.1.group.6 kind=Group rect=(577,427,68,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.6.text.0 kind=Text rect=(577,427,21,20) size=(Hug,Hug) text="trail" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.0.group.1.group.1.group.6.text.1 kind=Text rect=(602,427,43,20) size=(Hug,Hug) text="7/150" text_role=code text_color=foreground source=src/main.rs:147
+          root.group.0.group.1.card.0.group.1.text.2 kind=Text rect=(40,459,708,20) size=(Hug,Hug) text="unit propagation implied 1" text_role=code text_color=muted-foreground source=src/main.rs:215
+          root.group.0.group.1.card.0.group.1.plot[plot-cdcl] kind=Plot rect=(40,491,708,429) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:216
+      root.group.0.group.1.card.1 kind=Card rect=(788,72,756,872) size=(Fill(1.0),Fill(1.0)) surface_role=panel fill=card source=src/main.rs:207
+        root.group.0.group.1.card.1.group.0 kind=Group rect=(788,72,756,96) size=(Fill(1.0),Hug) source=src/main.rs:208
+          root.group.0.group.1.card.1.group.0.group.0 kind=Group rect=(812,96,708,24) size=(Hug,Hug) source=src/main.rs:209
+            root.group.0.group.1.card.1.group.0.group.0.heading.0 kind=Heading rect=(812,96,271,24) size=(Hug,Hug) text="WalkSAT — stochastic local search" text_role=title text_color=foreground source=src/main.rs:209
+            root.group.0.group.1.card.1.group.0.group.0.spacer.1 kind=Spacer rect=(1083,108,382,0) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:209
+            root.group.0.group.1.card.1.group.0.group.0.badge.2 kind=Badge rect=(1465,98,55,20) size=(Hug,Fixed(20.0)) text="solving" text_role=caption text_align=Center fill=info text_color=info source=src/main.rs:139
+          root.group.0.group.1.card.1.group.0.text.1 kind=Text rect=(812,128,708,16) size=(Hug,Hug) text="blue true · red false · warm glow = rece…" text_role=caption text_color=muted-foreground source=src/main.rs:210
+        root.group.0.group.1.card.1.group.1 kind=Group rect=(788,168,756,776) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:212
+          root.group.0.group.1.card.1.group.1.group.0 kind=Group rect=(812,168,708,247) size=(Hug,Hug) source=src/main.rs:213
+            root.group.0.group.1.card.1.group.1.group.0.spacer.0 kind=Spacer rect=(812,168,168,247) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:213
+            root.group.0.group.1.card.1.group.1.group.0.group.1 kind=Group rect=(980,168,372,247) size=(Hug,Hug) source=src/main.rs:134
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.0 kind=Group rect=(980,168,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.0 kind=cell rect=(980,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.1 kind=cell rect=(1005,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.2 kind=cell rect=(1030,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.3 kind=cell rect=(1055,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.4 kind=cell rect=(1080,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(182,117,15,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.5 kind=cell rect=(1105,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.6 kind=cell rect=(1130,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.7 kind=cell rect=(1155,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(174,124,21,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.8 kind=cell rect=(1180,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.9 kind=cell rect=(1205,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.10 kind=cell rect=(1230,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.11 kind=cell rect=(1255,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.12 kind=cell rect=(1280,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.13 kind=cell rect=(1305,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.0.cell.14 kind=cell rect=(1330,168,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.1 kind=Group rect=(980,193,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.0 kind=cell rect=(980,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.1 kind=cell rect=(1005,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.2 kind=cell rect=(1030,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.3 kind=cell rect=(1055,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.4 kind=cell rect=(1080,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.5 kind=cell rect=(1105,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.6 kind=cell rect=(1130,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.7 kind=cell rect=(1155,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.8 kind=cell rect=(1180,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.9 kind=cell rect=(1205,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.10 kind=cell rect=(1230,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.11 kind=cell rect=(1255,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.12 kind=cell rect=(1280,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.13 kind=cell rect=(1305,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.1.cell.14 kind=cell rect=(1330,193,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.2 kind=Group rect=(980,218,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.0 kind=cell rect=(980,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.1 kind=cell rect=(1005,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.2 kind=cell rect=(1030,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.3 kind=cell rect=(1055,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.4 kind=cell rect=(1080,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.5 kind=cell rect=(1105,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.6 kind=cell rect=(1130,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.7 kind=cell rect=(1155,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.8 kind=cell rect=(1180,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.9 kind=cell rect=(1205,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.10 kind=cell rect=(1230,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.11 kind=cell rect=(1255,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.12 kind=cell rect=(1280,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.13 kind=cell rect=(1305,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.2.cell.14 kind=cell rect=(1330,218,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.3 kind=Group rect=(980,243,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.0 kind=cell rect=(980,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.1 kind=cell rect=(1005,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.2 kind=cell rect=(1030,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(178,113,19,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.3 kind=cell rect=(1055,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.4 kind=cell rect=(1080,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.5 kind=cell rect=(1105,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.6 kind=cell rect=(1130,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.7 kind=cell rect=(1155,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.8 kind=cell rect=(1180,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.9 kind=cell rect=(1205,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.10 kind=cell rect=(1230,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.11 kind=cell rect=(1255,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.12 kind=cell rect=(1280,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.13 kind=cell rect=(1305,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.3.cell.14 kind=cell rect=(1330,243,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.4 kind=Group rect=(980,268,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.0 kind=cell rect=(980,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.1 kind=cell rect=(1005,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.2 kind=cell rect=(1030,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.3 kind=cell rect=(1055,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.4 kind=cell rect=(1080,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.5 kind=cell rect=(1105,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.6 kind=cell rect=(1130,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.7 kind=cell rect=(1155,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.8 kind=cell rect=(1180,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.9 kind=cell rect=(1205,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.10 kind=cell rect=(1230,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.11 kind=cell rect=(1255,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.12 kind=cell rect=(1280,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.13 kind=cell rect=(1305,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.4.cell.14 kind=cell rect=(1330,268,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(186,120,12,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.5 kind=Group rect=(980,293,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.0 kind=cell rect=(980,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.1 kind=cell rect=(1005,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.2 kind=cell rect=(1030,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.3 kind=cell rect=(1055,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.4 kind=cell rect=(1080,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.5 kind=cell rect=(1105,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.6 kind=cell rect=(1130,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.7 kind=cell rect=(1155,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.8 kind=cell rect=(1180,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.9 kind=cell rect=(1205,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.10 kind=cell rect=(1230,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.11 kind=cell rect=(1255,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.12 kind=cell rect=(1280,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.13 kind=cell rect=(1305,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(152,116,38,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.5.cell.14 kind=cell rect=(1330,293,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.6 kind=Group rect=(980,318,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.0 kind=cell rect=(980,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.1 kind=cell rect=(1005,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.2 kind=cell rect=(1030,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.3 kind=cell rect=(1055,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.4 kind=cell rect=(1080,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.5 kind=cell rect=(1105,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.6 kind=cell rect=(1130,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.7 kind=cell rect=(1155,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(149,115,40,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.8 kind=cell rect=(1180,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.9 kind=cell rect=(1205,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.10 kind=cell rect=(1230,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.11 kind=cell rect=(1255,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.12 kind=cell rect=(1280,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.13 kind=cell rect=(1305,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.6.cell.14 kind=cell rect=(1330,318,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.7 kind=Group rect=(980,343,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.0 kind=cell rect=(980,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.1 kind=cell rect=(1005,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.2 kind=cell rect=(1030,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.3 kind=cell rect=(1055,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.4 kind=cell rect=(1080,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.5 kind=cell rect=(1105,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.6 kind=cell rect=(1130,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.7 kind=cell rect=(1155,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.8 kind=cell rect=(1180,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.9 kind=cell rect=(1205,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.10 kind=cell rect=(1230,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.11 kind=cell rect=(1255,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.12 kind=cell rect=(1280,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.13 kind=cell rect=(1305,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.7.cell.14 kind=cell rect=(1330,343,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.8 kind=Group rect=(980,368,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.0 kind=cell rect=(980,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.1 kind=cell rect=(1005,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.2 kind=cell rect=(1030,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.3 kind=cell rect=(1055,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.4 kind=cell rect=(1080,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.5 kind=cell rect=(1105,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.6 kind=cell rect=(1130,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.7 kind=cell rect=(1155,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.8 kind=cell rect=(1180,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.9 kind=cell rect=(1205,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.10 kind=cell rect=(1230,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.11 kind=cell rect=(1255,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(158,118,33,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.12 kind=cell rect=(1280,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.13 kind=cell rect=(1305,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.8.cell.14 kind=cell rect=(1330,368,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+              root.group.0.group.1.card.1.group.1.group.0.group.1.group.9 kind=Group rect=(980,393,372,22) size=(Hug,Hug) source=src/main.rs:118
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.0 kind=cell rect=(980,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.1 kind=cell rect=(1005,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.2 kind=cell rect=(1030,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.3 kind=cell rect=(1055,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.4 kind=cell rect=(1080,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.5 kind=cell rect=(1105,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(167,121,26,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.6 kind=cell rect=(1130,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.7 kind=cell rect=(1155,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.8 kind=cell rect=(1180,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.9 kind=cell rect=(1205,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(174,109,23,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.10 kind=cell rect=(1230,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(189,123,9,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.11 kind=cell rect=(1255,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.12 kind=cell rect=(1280,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(46,81,122,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.13 kind=cell rect=(1305,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(181,116,16,255)
+                root.group.0.group.1.card.1.group.1.group.0.group.1.group.9.cell.14 kind=cell rect=(1330,393,22,22) size=(Fixed(22.0),Fixed(22.0)) fill=rgba(124,67,66,255)
+            root.group.0.group.1.card.1.group.1.group.0.spacer.2 kind=Spacer rect=(1352,168,168,247) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:213
+          root.group.0.group.1.card.1.group.1.group.1 kind=Group rect=(812,427,708,20) size=(Hug,Hug) source=src/main.rs:146
+            root.group.0.group.1.card.1.group.1.group.1.group.0 kind=Group rect=(812,427,45,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.1.group.1.group.1.group.0.text.0 kind=Text rect=(812,427,24,20) size=(Hug,Hug) text="flips" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.1.group.1.group.1.group.0.text.1 kind=Text rect=(840,427,17,20) size=(Hug,Hug) text="11" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.1.group.1.group.1.group.1 kind=Group rect=(873,427,99,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.1.group.1.group.1.group.1.text.0 kind=Text rect=(873,427,78,20) size=(Hug,Hug) text="unsat clauses" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.1.group.1.group.1.group.1.text.1 kind=Text rect=(955,427,17,20) size=(Hug,Hug) text="62" text_role=code text_color=foreground source=src/main.rs:147
+            root.group.0.group.1.card.1.group.1.group.1.group.2 kind=Group rect=(988,427,74,20) size=(Hug,Hug) source=src/main.rs:147
+              root.group.0.group.1.card.1.group.1.group.1.group.2.text.0 kind=Text rect=(988,427,53,20) size=(Hug,Hug) text="best ever" text_role=caption text_color=muted-foreground source=src/main.rs:147
+              root.group.0.group.1.card.1.group.1.group.1.group.2.text.1 kind=Text rect=(1045,427,17,20) size=(Hug,Hug) text="62" text_role=code text_color=foreground source=src/main.rs:147
+          root.group.0.group.1.card.1.group.1.text.2 kind=Text rect=(812,459,708,20) size=(Hug,Hug) text="flipping — cannot prove UNSAT, only stum…" text_role=code text_color=muted-foreground source=src/main.rs:215
+          root.group.0.group.1.card.1.group.1.plot[plot-walksat] kind=Plot rect=(812,491,708,429) size=(Fill(1.0),Fill(1.0)) source=src/main.rs:216
