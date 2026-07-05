@@ -338,9 +338,39 @@ fn review() -> Result<(), Box<dyn std::error::Error>> {
     }
 }
 
+/// `--race [seed]`: run both solvers headless to completion and print
+/// step counts — the numbers behind the UI race, without the pacing.
+fn race(seed: u64) {
+    let cnf = cnf::random_3sat(NUM_VARS, 4.26, seed);
+    let mut cdcl = cdcl::Cdcl::new(&cnf, seed);
+    let mut steps = 0u64;
+    while cdcl.status == cdcl::Status::Running && steps < 50_000_000 {
+        cdcl.step();
+        steps += 1;
+    }
+    println!(
+        "seed {seed}: CDCL {:?} in {steps} steps ({} decisions, {} propagations, {} conflicts, {} learned, {} restarts)",
+        cdcl.status, cdcl.decisions, cdcl.propagations, cdcl.conflicts, cdcl.learned, cdcl.restarts
+    );
+    let mut walk = walksat::WalkSat::new(&cnf, seed);
+    let mut flips = 0u64;
+    while flips < 50_000_000 && walk.step() {
+        flips += 1;
+    }
+    println!(
+        "seed {seed}: WalkSAT {} in {flips} flips",
+        if walk.solved { "SAT" } else { "gave up" }
+    );
+}
+
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     if std::env::args().any(|a| a == "--review") {
         return review();
+    }
+    if std::env::args().any(|a| a == "--race") {
+        let seed = std::env::args().last().and_then(|s| s.parse().ok()).unwrap_or(1);
+        race(seed);
+        return Ok(());
     }
     let viewport = Rect::new(0.0, 0.0, 1560.0, 960.0);
     let config = HostConfig::default().with_redraw_interval(Duration::from_millis(33));
