@@ -15,6 +15,7 @@
 mod cdcl;
 mod cnf;
 mod engine;
+mod sudoku;
 #[cfg(test)]
 mod tests;
 mod walksat;
@@ -27,10 +28,7 @@ use damascene_core::plot::{Decimation, LegendPosition, PlotSpec, Scale, line, sc
 use damascene_core::prelude::*;
 use damascene_winit_wgpu::HostConfig;
 
-use engine::{Cell, Control, Panel, PanelSnapshot, PanelStatus, Params};
-
-const NUM_VARS: usize = 150;
-const GRID_COLS: usize = 15;
+use engine::{Cell, Control, Palette, Panel, PanelSnapshot, PanelStatus, Params, Problem};
 
 // Dark-surface palette (validated: lightness band, chroma, CVD ΔE, contrast).
 const BLUE: [u8; 3] = [0x39, 0x87, 0xE5]; // variable = true
@@ -40,6 +38,20 @@ const AQUA: [u8; 3] = [0x19, 0x9E, 0x70]; // unsat-count line
 const VIOLET: [u8; 3] = [0x90, 0x85, 0xE9]; // trail-depth line
 const MUTED: [u8; 3] = [0x89, 0x87, 0x81]; // best-ever line
 const CELL_DARK: [u8; 3] = [0x26, 0x26, 0x24]; // shading target / unassigned
+const GRAY_CELL: [u8; 3] = [0x4A, 0x4A, 0x46]; // violated one-hot (sudoku)
+
+/// Digit hues 1..=9 for the sudoku view.
+const DIGITS: [[u8; 3]; 9] = [
+    [0x39, 0x87, 0xE5], // 1 blue
+    [0x19, 0x9E, 0x70], // 2 aqua
+    [0xC9, 0x85, 0x00], // 3 yellow
+    [0x90, 0x85, 0xE9], // 4 violet
+    [0xE6, 0x67, 0x67], // 5 red
+    [0xD5, 0x51, 0x81], // 6 magenta
+    [0xD9, 0x59, 0x26], // 7 orange
+    [0x00, 0x83, 0x00], // 8 green
+    [0x58, 0xA0, 0xA8], // 9 teal
+];
 
 fn mix(a: [u8; 3], b: [u8; 3], t: f32) -> [u8; 3] {
     let t = t.clamp(0.0, 1.0);
@@ -65,18 +77,21 @@ struct SatApp {
     cdcl_snap: PanelSnapshot,
     walksat_snap: PanelSnapshot,
     speed: String,
+    problem: String,
     ratio: String,
+    givens: String,
     seed: u64,
+    instance_info: String,
 }
 
 impl SatApp {
     fn new() -> Self {
         let params = Params {
-            num_vars: NUM_VARS,
-            ratio: 4.26,
+            problem: Problem::Random3Sat { ratio: 4.26 },
             instance_seed: 1,
             solver_salt: 1,
         };
+        let instance_info = Self::describe(&params);
         let control = Control::new(params);
         let cdcl = engine::spawn_cdcl(&control);
         let walksat = engine::spawn_walksat(&control);
@@ -87,39 +102,63 @@ impl SatApp {
             cdcl_snap: PanelSnapshot::empty(),
             walksat_snap: PanelSnapshot::empty(),
             speed: "20".to_string(),
+            problem: "random".to_string(),
             ratio: "4.26".to_string(),
+            givens: "30".to_string(),
             seed: 1,
+            instance_info,
         }
     }
 
-    fn cell_color(kind: PanelKind, cell: &Cell) -> Color {
-        match kind {
-            PanelKind::Cdcl => match cell.val {
-                0 => rgb(CELL_DARK),
-                v => {
-                    let hue = if v > 0 { BLUE } else { RED };
-                    // Root assignments bright, deep speculation dim.
-                    rgb(mix(hue, CELL_DARK, 0.15 + 0.62 * cell.depth))
+    fn describe(params: &Params) -> String {
+        let cnf = engine::instance(params);
+        format!(
+            "{} vars · {} clauses · seed {}",
+            cnf.num_vars,
+            cnf.clauses.len(),
+            params.instance_seed
+        )
+    }
+
+    fn cell_color(kind: PanelKind, palette: Palette, cell: &Cell) -> Color {
+        let hue = match (palette, cell.val) {
+            (Palette::Binary, 0) | (Palette::Digits, 0) => return rgb(CELL_DARK),
+            (Palette::Binary, v) => {
+                if v > 0 {
+                    BLUE
+                } else {
+                    RED
                 }
-            },
+            }
+            (Palette::Digits, -2) => GRAY_CELL, // violated one-hot
+            (Palette::Digits, d) => DIGITS[(d - 1) as usize % 9],
+        };
+        match kind {
+            // Root assignments bright, deep speculation dim.
+            PanelKind::Cdcl => rgb(mix(hue, CELL_DARK, 0.15 + 0.62 * cell.depth)),
             PanelKind::WalkSat => {
-                let hue = if cell.val > 0 { BLUE } else { RED };
-                let base = mix(hue, CELL_DARK, 0.55);
-                // Recently flipped variables glow warm.
-                rgb(mix(base, YELLOW, cell.depth * 0.85))
+                let base = mix(hue, CELL_DARK, 0.5);
+                // Recently flipped cells glow: warm in the binary view,
+                // toward white in the digit view (yellow is a digit hue).
+                match palette {
+                    Palette::Binary => rgb(mix(base, YELLOW, cell.depth * 0.85)),
+                    Palette::Digits => rgb(mix(base, [0xE8, 0xE8, 0xE0], cell.depth * 0.6)),
+                }
             }
         }
     }
 
-    fn grid(kind: PanelKind, cells: &[Cell]) -> El {
+    fn grid(kind: PanelKind, snap: &PanelSnapshot) -> El {
+        let cols = snap.cols.max(1);
+        let size = ((372.0 - 3.0 * (cols as f32 - 1.0)) / cols as f32).clamp(16.0, 36.0);
         let mut rows = Vec::new();
-        for chunk in cells.chunks(GRID_COLS) {
+        for chunk in snap.cells.chunks(cols) {
             rows.push(
                 row(chunk.iter().map(|cell| {
                     let el = El::new(Kind::Custom("cell"))
-                        .width(Size::Fixed(22.0))
-                        .height(Size::Fixed(22.0))
-                        .fill(Self::cell_color(kind, cell))
+                        .width(Size::Fixed(size))
+                        .height(Size::Fixed(size))
+                        .fill(Self::cell_color(kind, snap.palette, cell))
                         .allow_lint(FindingKind::RawColor) // cell color is data
                         .radius(4.0);
                     if cell.decision {
@@ -143,24 +182,34 @@ impl SatApp {
     }
 
     fn stats_row(stats: &[(&'static str, String)]) -> El {
-        row(stats.iter().map(|(label, value)| {
-            row([text(*label).caption().muted(), mono(value.clone()).small()]).gap(tokens::SPACE_1)
+        column(stats.chunks(6).map(|chunk| {
+            row(chunk.iter().map(|(label, value)| {
+                row([text(*label).caption().muted(), mono(value.clone()).small()])
+                    .gap(tokens::SPACE_1)
+            }))
+            .gap(tokens::SPACE_4)
         }))
-        .gap(tokens::SPACE_4)
+        .gap(tokens::SPACE_1)
     }
 
     fn panel(&self, kind: PanelKind) -> El {
-        let (title, subtitle, snap) = match kind {
-            PanelKind::Cdcl => (
-                "CDCL — deduction",
-                "blue true · red false · bright = near root · ring = decision",
-                &self.cdcl_snap,
-            ),
-            PanelKind::WalkSat => (
-                "WalkSAT — stochastic local search",
-                "blue true · red false · warm glow = recently flipped",
-                &self.walksat_snap,
-            ),
+        let (title, snap) = match kind {
+            PanelKind::Cdcl => ("CDCL — deduction", &self.cdcl_snap),
+            PanelKind::WalkSat => ("WalkSAT — stochastic local search", &self.walksat_snap),
+        };
+        let subtitle = match (kind, snap.palette) {
+            (PanelKind::Cdcl, Palette::Binary) => {
+                "blue true · red false · bright = near root · ring = decision"
+            }
+            (PanelKind::Cdcl, Palette::Digits) => {
+                "hue = digit · bright = near root · ring = guessed cell"
+            }
+            (PanelKind::WalkSat, Palette::Binary) => {
+                "locked to CDCL's compute · blue true · red false · warm glow = flipped"
+            }
+            (PanelKind::WalkSat, Palette::Digits) => {
+                "locked to CDCL's compute · hue = settled digit · gray = unsettled · glow = flipped"
+            }
         };
 
         let spec = match kind {
@@ -215,15 +264,25 @@ impl SatApp {
             base.to_string()
         };
 
+        // The chaser stalls at compute parity once the pacer has answered.
+        let headline = if kind == PanelKind::WalkSat
+            && snap.status == PanelStatus::Running
+            && self.cdcl_snap.status != PanelStatus::Running
+        {
+            "work budget frozen — CDCL already answered with the same compute".to_string()
+        } else {
+            snap.headline.clone()
+        };
+
         card([
             card_header([
                 row([h3(title), spacer(), Self::status_badge(snap.status)]).align(Align::Center),
                 text(subtitle).caption().muted(),
             ]),
             card_content([
-                row([spacer(), Self::grid(kind, &snap.cells), spacer()]),
+                row([spacer(), Self::grid(kind, snap), spacer()]),
                 Self::stats_row(&snap.stats),
-                mono(snap.headline.clone()).small().muted(),
+                mono(headline).small().muted(),
                 plot(spec).key(plot_key).height(Size::Fill(1.0)),
             ])
             .gap(tokens::SPACE_3)
@@ -233,6 +292,14 @@ impl SatApp {
         .height(Size::Fill(1.0))
     }
 
+    fn current_problem(&self) -> Problem {
+        if self.problem == "sudoku" {
+            Problem::Sudoku { givens: self.givens.parse().unwrap_or(30) }
+        } else {
+            Problem::Random3Sat { ratio: self.ratio.parse().unwrap_or(4.26) }
+        }
+    }
+
     fn reseed(&mut self, new_instance: bool) {
         let mut params = self.control.params.lock().unwrap();
         if new_instance {
@@ -240,8 +307,10 @@ impl SatApp {
             params.instance_seed = self.seed;
         }
         params.solver_salt += 1;
-        params.ratio = self.ratio.parse().unwrap_or(4.26);
+        params.problem = self.current_problem();
+        let params_copy = params.clone();
         drop(params);
+        self.instance_info = Self::describe(&params_copy);
         self.control.generation.fetch_add(1, Relaxed);
     }
 }
@@ -257,13 +326,29 @@ impl App for SatApp {
     }
 
     fn build(&self, _cx: &BuildCx) -> El {
-        let num_clauses = (NUM_VARS as f64 * self.ratio.parse().unwrap_or(4.26)).round() as usize;
+        let param_tabs = if self.problem == "sudoku" {
+            vec![
+                text("givens").caption().muted(),
+                tabs_list(
+                    "givens",
+                    &self.givens,
+                    [("40", "40"), ("30", "30"), ("25", "25")],
+                ),
+            ]
+        } else {
+            vec![
+                text("ratio").caption().muted(),
+                tabs_list(
+                    "ratio",
+                    &self.ratio,
+                    [("3.0", "easy"), ("4.26", "critical"), ("5.2", "unsat")],
+                ),
+            ]
+        };
         page([
             toolbar([
                 toolbar_title("SAT playground"),
-                text(format!("{NUM_VARS} vars · {num_clauses} clauses · seed {}", self.seed))
-                    .caption()
-                    .muted(),
+                text(self.instance_info.clone()).caption().muted(),
                 spacer(),
                 button("Step").key("step").secondary(),
                 button("Rerun").key("rerun").secondary(),
@@ -271,20 +356,25 @@ impl App for SatApp {
             ])
             .gap(tokens::SPACE_3),
             row([
-                text("ratio").caption().muted(),
+                text("problem").caption().muted(),
                 tabs_list(
-                    "ratio",
-                    &self.ratio,
-                    [("3.0", "easy"), ("4.26", "critical"), ("5.2", "unsat")],
+                    "problem",
+                    &self.problem,
+                    [("random", "random 3-SAT"), ("sudoku", "sudoku")],
                 ),
+            ]
+            .into_iter()
+            .chain(param_tabs)
+            .chain([
                 spacer(),
-                text("steps/s").caption().muted(),
+                text("CDCL steps/s").caption().muted(),
                 tabs_list(
                     "speed",
                     &self.speed,
                     [("0", "0"), ("2", "2"), ("20", "20"), ("500", "500"), ("max", "∞")],
                 ),
             ])
+            .collect::<Vec<_>>())
             .gap(tokens::SPACE_3)
             .align(Align::Center),
             row([self.panel(PanelKind::Cdcl), self.panel(PanelKind::WalkSat)])
@@ -301,7 +391,10 @@ impl App for SatApp {
                 s => s.parse().unwrap_or(20),
             };
             self.control.speed.store(speed, Relaxed);
-        } else if tabs::apply_event(&mut self.ratio, &event, "ratio", |s| Some(s.to_string())) {
+        } else if tabs::apply_event(&mut self.ratio, &event, "ratio", |s| Some(s.to_string()))
+            || tabs::apply_event(&mut self.givens, &event, "givens", |s| Some(s.to_string()))
+            || tabs::apply_event(&mut self.problem, &event, "problem", |s| Some(s.to_string()))
+        {
             self.reseed(true);
         } else if event.is_click_or_activate("step") {
             self.control.speed.store(0, Relaxed);
@@ -315,10 +408,19 @@ impl App for SatApp {
     }
 }
 
+fn new_app() -> SatApp {
+    let mut app = SatApp::new();
+    if std::env::args().any(|a| a == "--sudoku") {
+        app.problem = "sudoku".to_string();
+        app.reseed(false);
+    }
+    app
+}
+
 /// `--review`: headless render to out/review.{svg,lint.txt,…} — the
 /// damascene no-window review loop.
 fn review() -> Result<(), Box<dyn std::error::Error>> {
-    let mut app = SatApp::new();
+    let mut app = new_app();
     std::thread::sleep(Duration::from_millis(600)); // let the workers publish
     app.before_build();
     let theme = app.theme();
@@ -338,29 +440,56 @@ fn review() -> Result<(), Box<dyn std::error::Error>> {
     }
 }
 
-/// `--race [seed]`: run both solvers headless to completion and print
-/// step counts — the numbers behind the UI race, without the pacing.
-fn race(seed: u64) {
-    let cnf = cnf::random_3sat(NUM_VARS, 4.26, seed);
+/// `--race [seed]`: run both solvers headless at equal compute work
+/// (clause/literal touches) and print the verdict — the numbers behind
+/// the UI race, without the pacing.
+fn race(problem: Problem, seed: u64) {
+    let params = Params { problem, instance_seed: seed, solver_salt: seed };
+    let cnf = engine::instance(&params);
+    let name = match problem {
+        Problem::Random3Sat { ratio } => format!("random 3-SAT r={ratio}"),
+        Problem::Sudoku { givens } => format!("sudoku givens={givens}"),
+    };
+
     let mut cdcl = cdcl::Cdcl::new(&cnf, seed);
     let mut steps = 0u64;
     while cdcl.status == cdcl::Status::Running && steps < 50_000_000 {
         cdcl.step();
         steps += 1;
     }
+    let budget = cdcl.work;
     println!(
-        "seed {seed}: CDCL {:?} in {steps} steps ({} decisions, {} propagations, {} conflicts, {} learned, {} restarts)",
-        cdcl.status, cdcl.decisions, cdcl.propagations, cdcl.conflicts, cdcl.learned, cdcl.restarts
+        "{name} seed {seed}: CDCL {:?} · work {} ({} decisions, {} propagations, {} conflicts, {} restarts)",
+        cdcl.status,
+        engine::format_count(budget),
+        cdcl.decisions,
+        cdcl.propagations,
+        cdcl.conflicts,
+        cdcl.restarts,
     );
+
     let mut walk = walksat::WalkSat::new(&cnf, seed);
-    let mut flips = 0u64;
-    while flips < 50_000_000 && walk.step() {
-        flips += 1;
+    let mut at_budget: Option<usize> = None;
+    // Give WalkSAT 10x CDCL's budget, noting where it stood at parity.
+    while walk.work < budget.saturating_mul(10) {
+        if at_budget.is_none() && walk.work >= budget {
+            at_budget = Some(walk.unsat_count());
+        }
+        if !walk.step() {
+            break;
+        }
     }
-    println!(
-        "seed {seed}: WalkSAT {} in {flips} flips",
-        if walk.solved { "SAT" } else { "gave up" }
-    );
+    let verdict = if walk.solved {
+        let ratio = walk.work as f64 / budget.max(1) as f64;
+        format!("SAT · work {} ({ratio:.2}x CDCL)", engine::format_count(walk.work))
+    } else {
+        format!("unsolved at 10x CDCL's work (best {})", walk.best_unsat)
+    };
+    let parity = match at_budget {
+        Some(u) => format!(" · {u} unsat at CDCL's budget"),
+        None => String::new(),
+    };
+    println!("{name} seed {seed}: WalkSAT {verdict} · {} flips{parity}", walk.flips);
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
@@ -369,10 +498,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     }
     if std::env::args().any(|a| a == "--race") {
         let seed = std::env::args().last().and_then(|s| s.parse().ok()).unwrap_or(1);
-        race(seed);
+        race(Problem::Random3Sat { ratio: 4.26 }, seed);
+        race(Problem::Sudoku { givens: 30 }, seed);
         return Ok(());
     }
     let viewport = Rect::new(0.0, 0.0, 1560.0, 960.0);
     let config = HostConfig::default().with_redraw_interval(Duration::from_millis(33));
-    damascene_winit_wgpu::run_with_config("SAT playground", viewport, SatApp::new(), config)
+    damascene_winit_wgpu::run_with_config("SAT playground", viewport, new_app(), config)
 }

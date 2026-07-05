@@ -28,6 +28,10 @@ pub struct WalkSat {
     pub flip_count: Vec<u32>,
     pub last_flip: Vec<u64>,
     pub solved: bool,
+    /// Compute-work proxy in clause touches: every occurs-list entry
+    /// examined for a break count or updated by a flip counts one — the
+    /// same currency as CDCL's watch/analysis touches.
+    pub work: u64,
 }
 
 const NOT_IN_UNSAT: usize = usize::MAX;
@@ -59,6 +63,7 @@ impl WalkSat {
             flip_count: vec![0; n],
             last_flip: vec![0; n],
             solved: false,
+            work: 0,
         };
         for ci in 0..m {
             s.n_true[ci] = s.clauses[ci]
@@ -81,14 +86,15 @@ impl WalkSat {
 
     /// Break count: satisfied clauses that flipping `v` would break —
     /// exactly those where v's true literal is the sole satisfier.
-    fn break_count(&self, v: usize) -> usize {
-        self.occurs[self.true_lit(v).idx()]
-            .iter()
-            .filter(|&&ci| self.n_true[ci] == 1)
-            .count()
+    fn break_count(&mut self, v: usize) -> usize {
+        let occ = &self.occurs[self.true_lit(v).idx()];
+        self.work += occ.len() as u64;
+        occ.iter().filter(|&&ci| self.n_true[ci] == 1).count()
     }
 
     fn flip(&mut self, v: usize) {
+        self.work += (self.occurs[self.true_lit(v).idx()].len()
+            + self.occurs[self.true_lit(v).negate().idx()].len()) as u64;
         // The old true literal goes false...
         for i in 0..self.occurs[self.true_lit(v).idx()].len() {
             let ci = self.occurs[self.true_lit(v).idx()][i];

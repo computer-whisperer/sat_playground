@@ -3,6 +3,7 @@
 
 use crate::cdcl::{Cdcl, Status};
 use crate::cnf::{Cnf, random_3sat};
+use crate::sudoku;
 use crate::walksat::WalkSat;
 
 fn brute_force_sat(cnf: &Cnf) -> bool {
@@ -75,6 +76,41 @@ fn cdcl_terminates_at_ui_scale() {
             "seed {seed} did not terminate within the step budget"
         );
     }
+}
+
+#[test]
+fn sudoku_encoding_solves_to_valid_grids() {
+    for seed in 0..5 {
+        for &givens in &[40, 30, 25] {
+            let puzzle = sudoku::generate(seed, givens);
+            let cnf = sudoku::encode(&puzzle);
+            let mut solver = Cdcl::new(&cnf, seed);
+            let mut steps = 0u64;
+            while solver.status == Status::Running && steps < 20_000_000 {
+                solver.step();
+                steps += 1;
+            }
+            assert_eq!(solver.status, Status::Sat, "seed {seed} givens {givens}");
+            let grid = sudoku::decode(|v| solver.var_state(v).0);
+            assert!(
+                sudoku::valid_solution(&grid, &puzzle),
+                "invalid solution, seed {seed} givens {givens}"
+            );
+        }
+    }
+}
+
+#[test]
+fn work_counters_advance() {
+    let cnf = random_3sat(100, 4.0, 7);
+    let mut cdcl = Cdcl::new(&cnf, 7);
+    let mut walk = WalkSat::new(&cnf, 7);
+    for _ in 0..1000 {
+        cdcl.step();
+        walk.step();
+    }
+    assert!(cdcl.work > 1000, "CDCL work counter barely moved: {}", cdcl.work);
+    assert!(walk.work > 1000, "WalkSAT work counter barely moved: {}", walk.work);
 }
 
 #[test]

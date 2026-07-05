@@ -76,6 +76,11 @@ pub struct Cdcl {
     pub conflicts: u64,
     pub learned: u64,
     pub restarts: u64,
+    /// Compute-work proxy in clause/literal touches: every watcher clause
+    /// examined, replacement literal scanned, analysis literal resolved,
+    /// trail entry popped, and decision candidate scanned counts one. The
+    /// common currency for fair pacing against WalkSAT's occurs-list scans.
+    pub work: u64,
 }
 
 impl Cdcl {
@@ -106,9 +111,18 @@ impl Cdcl {
             conflicts: 0,
             learned: 0,
             restarts: 0,
+            work: 0,
         };
         for lits in &cnf.clauses {
-            s.add_clause(lits.clone(), false);
+            let ci = s.add_clause(lits.clone(), false);
+            // Unit input clauses (e.g. puzzle givens) assign at level 0.
+            if lits.len() == 1 {
+                match s.value(lits[0]) {
+                    None => s.enqueue(lits[0], Some(ci)),
+                    Some(false) => s.status = Status::Unsat,
+                    Some(true) => {}
+                }
+            }
         }
         s
     }
@@ -144,6 +158,7 @@ impl Cdcl {
 
     fn backtrack(&mut self, to_level: u32) {
         let keep = self.trail_lim[to_level as usize];
+        self.work += (self.trail.len() - keep) as u64;
         for &l in &self.trail[keep..] {
             let v = l.var();
             self.assign[v] = None;
@@ -177,6 +192,7 @@ impl Cdcl {
         let mut i = 0;
         while i < ws.len() {
             let ci = ws[i];
+            self.work += 1;
             // Normalize so the falsified watch sits at lits[1].
             if self.clauses[ci].lits[0] == false_lit {
                 self.clauses[ci].lits.swap(0, 1);
@@ -187,8 +203,10 @@ impl Cdcl {
                 continue;
             }
             // Try to move the watch to a non-false literal.
-            let replacement = (2..self.clauses[ci].lits.len())
-                .find(|&k| self.value(self.clauses[ci].lits[k]) != Some(false));
+            let replacement = (2..self.clauses[ci].lits.len()).find(|&k| {
+                self.work += 1;
+                self.value(self.clauses[ci].lits[k]) != Some(false)
+            });
             if let Some(k) = replacement {
                 self.clauses[ci].lits.swap(1, k);
                 let w = self.clauses[ci].lits[1];
@@ -225,6 +243,7 @@ impl Cdcl {
 
         loop {
             for k in 0..self.clauses[confl].lits.len() {
+                self.work += 1;
                 let q = self.clauses[confl].lits[k];
                 if Some(q) == resolve_on {
                     continue; // the literal we are resolving away
@@ -244,6 +263,7 @@ impl Cdcl {
             index -= 1;
             while !self.seen[self.trail[index].var()] {
                 index -= 1;
+                self.work += 1;
             }
             let pl = self.trail[index];
             self.seen[pl.var()] = false;
@@ -344,6 +364,9 @@ impl Cdcl {
         }
 
         // 5. Decide: highest-activity unassigned variable, saved phase.
+        // (Linear scan — a real solver's heap pick is O(log n); we count
+        // the work we actually do.)
+        self.work += self.num_vars as u64;
         let var = (0..self.num_vars)
             .filter(|&v| self.assign[v].is_none())
             .max_by(|&a, &b| self.activity[a].total_cmp(&self.activity[b]))

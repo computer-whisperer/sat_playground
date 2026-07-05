@@ -1,10 +1,14 @@
-//! Solver worker threads: pacing (pause / single-step / rate-limited /
-//! unlimited), instance rebuilds, and per-frame snapshots for the UI.
+//! Solver worker threads: pacing, instance rebuilds, and per-frame
+//! snapshots for the UI.
 //!
-//! Same shape as an mlx86 reporter: the solver thread owns the hot loop
-//! and periodically publishes into a mutex-guarded snapshot the render
-//! thread reads. Plot samples go straight into damascene `SeriesHandle`s
-//! (they are Send + Sync appendable).
+//! Fair-race pacing: the speed control paces **CDCL** in observable
+//! steps/s (so single-stepping stays meaningful), and CDCL publishes its
+//! cumulative compute work (clause/literal touches). The WalkSAT worker
+//! is a *chaser*: it flips only until its own work counter catches up,
+//! so at any instant both solvers have spent roughly the same compute —
+//! the analog of comparing metaheuristics by trial count, adapted to
+//! solvers whose cost lives in the inner loops rather than a fitness
+//! evaluation.
 
 use std::sync::atomic::{AtomicU32, AtomicU64, Ordering::Relaxed};
 use std::sync::{Arc, Mutex};
@@ -14,24 +18,55 @@ use damascene_core::plot::{Sample, SeriesHandle};
 
 use crate::cdcl::{Cdcl, Event, Status};
 use crate::cnf::{Cnf, random_3sat};
+use crate::sudoku;
 use crate::walksat::WalkSat;
+
+#[derive(Clone, Copy, PartialEq)]
+pub enum Problem {
+    Random3Sat { ratio: f64 },
+    Sudoku { givens: usize },
+}
+
+pub const RANDOM_VARS: usize = 150;
 
 #[derive(Clone)]
 pub struct Params {
-    pub num_vars: usize,
-    pub ratio: f64,
+    pub problem: Problem,
     pub instance_seed: u64,
     pub solver_salt: u64,
 }
 
+pub fn instance(params: &Params) -> Cnf {
+    match params.problem {
+        Problem::Random3Sat { ratio } => {
+            random_3sat(RANDOM_VARS, ratio, params.instance_seed)
+        }
+        Problem::Sudoku { givens } => {
+            sudoku::encode(&sudoku::generate(params.instance_seed, givens))
+        }
+    }
+}
+
 pub struct Control {
-    /// Steps per second; 0 = paused, u32::MAX = unlimited.
+    /// CDCL steps per second; 0 = paused, u32::MAX = unlimited.
     pub speed: AtomicU32,
     /// Pending single-step requests (consumed while paused).
     pub step_once: AtomicU32,
     /// Bumped whenever workers should rebuild from `params`.
     pub generation: AtomicU64,
     pub params: Mutex<Params>,
+    /// CDCL's published cumulative work, tagged with its generation so
+    /// the chaser never runs against a stale target: (gen & 0xFFFF) << 48
+    /// | work. A single atomic keeps the pair consistent.
+    pacer_work: AtomicU64,
+}
+
+fn pack_work(generation: u64, work: u64) -> u64 {
+    (generation & 0xFFFF) << 48 | (work & 0xFFFF_FFFF_FFFF)
+}
+
+fn unpack_work(v: u64, generation: u64) -> Option<u64> {
+    (v >> 48 == generation & 0xFFFF).then_some(v & 0xFFFF_FFFF_FFFF)
 }
 
 impl Control {
@@ -41,6 +76,7 @@ impl Control {
             step_once: AtomicU32::new(0),
             generation: AtomicU64::new(0),
             params: Mutex::new(params),
+            pacer_work: AtomicU64::new(pack_work(0, 0)),
         })
     }
 }
@@ -52,12 +88,20 @@ pub enum PanelStatus {
     Unsat,
 }
 
-/// One variable's cell in the grid. `val`: -1 false, 0 unassigned,
-/// +1 true. `depth`: 0..1 shading channel (decision depth for CDCL,
-/// flip recency for WalkSAT). `decision`: draw a ring.
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Palette {
+    /// `val`: -1 false, 0 unassigned, +1 true.
+    Binary,
+    /// `val`: 0 undecided, 1..=9 digit, -2 violated one-hot (no/multiple
+    /// digits true).
+    Digits,
+}
+
+/// One grid cell. `depth`: 0..1 shading channel (decision depth for
+/// CDCL, flip recency for WalkSAT). `decision`: draw a ring.
 #[derive(Clone, Copy)]
 pub struct Cell {
-    pub val: i8,
+    pub val: i16,
     pub depth: f32,
     pub decision: bool,
 }
@@ -65,6 +109,8 @@ pub struct Cell {
 #[derive(Clone)]
 pub struct PanelSnapshot {
     pub cells: Vec<Cell>,
+    pub cols: usize,
+    pub palette: Palette,
     pub stats: Vec<(&'static str, String)>,
     pub status: PanelStatus,
     pub headline: String,
@@ -75,6 +121,8 @@ impl PanelSnapshot {
     pub fn empty() -> Self {
         PanelSnapshot {
             cells: Vec::new(),
+            cols: 15,
+            palette: Palette::Binary,
             stats: Vec::new(),
             status: PanelStatus::Running,
             headline: String::new(),
@@ -83,11 +131,21 @@ impl PanelSnapshot {
     }
 }
 
+pub fn format_count(n: u64) -> String {
+    match n {
+        0..=9_999 => n.to_string(),
+        10_000..=999_999 => format!("{:.1}k", n as f64 / 1e3),
+        _ => format!("{:.1}M", n as f64 / 1e6),
+    }
+}
+
 /// A solver wrapped for the worker loop.
 trait Runner {
     fn new(params: &Params, primary: &SeriesHandle, secondary: &SeriesHandle) -> Self;
     /// One observable step. Returns false once halted (SAT/UNSAT).
     fn step(&mut self) -> bool;
+    /// Cumulative compute work (clause/literal touches).
+    fn work(&self) -> u64;
     fn publish(&self, snap: &mut PanelSnapshot);
 }
 
@@ -125,6 +183,7 @@ impl StridedSeries {
 
 struct CdclRunner {
     solver: Cdcl,
+    problem: Problem,
     steps: u64,
     trail_series: StridedSeries,
     conflict_series: StridedSeries,
@@ -138,6 +197,7 @@ impl Runner for CdclRunner {
         let cnf = instance(params);
         CdclRunner {
             solver: Cdcl::new(&cnf, params.solver_salt),
+            problem: params.problem,
             steps: 0,
             trail_series: StridedSeries::new(primary),
             conflict_series: StridedSeries::new(secondary),
@@ -182,40 +242,70 @@ impl Runner for CdclRunner {
         true
     }
 
+    fn work(&self) -> u64 {
+        self.solver.work
+    }
+
     fn publish(&self, snap: &mut PanelSnapshot) {
-        let n = self.solver.num_vars();
-        let max_level = self.solver.decision_level().max(1) as f32;
+        let s = &self.solver;
+        let n = s.num_vars();
+        let max_level = s.decision_level().max(1) as f32;
         snap.cells.clear();
-        for v in 0..n {
-            let (val, level, decision) = self.solver.var_state(v);
-            snap.cells.push(Cell {
-                val: match val {
-                    Some(true) => 1,
-                    Some(false) => -1,
-                    None => 0,
-                },
-                depth: level as f32 / max_level,
-                decision,
-            });
+        match self.problem {
+            Problem::Random3Sat { .. } => {
+                snap.cols = 15;
+                snap.palette = Palette::Binary;
+                for v in 0..n {
+                    let (val, level, decision) = s.var_state(v);
+                    snap.cells.push(Cell {
+                        val: match val {
+                            Some(true) => 1,
+                            Some(false) => -1,
+                            None => 0,
+                        },
+                        depth: level as f32 / max_level,
+                        decision,
+                    });
+                }
+            }
+            Problem::Sudoku { .. } => {
+                snap.cols = 9;
+                snap.palette = Palette::Digits;
+                for cell in 0..sudoku::CELLS {
+                    let mut out = Cell { val: 0, depth: 0.0, decision: false };
+                    for d in 0..9 {
+                        let (val, level, decision) = s.var_state(cell * 9 + d);
+                        if val == Some(true) {
+                            out = Cell {
+                                val: d as i16 + 1,
+                                depth: level as f32 / max_level,
+                                decision,
+                            };
+                            break;
+                        }
+                    }
+                    snap.cells.push(out);
+                }
+            }
         }
-        snap.status = match self.solver.status {
+        snap.status = match s.status {
             Status::Running => PanelStatus::Running,
             Status::Sat => PanelStatus::Sat,
             Status::Unsat => PanelStatus::Unsat,
         };
         snap.steps = self.steps;
-        let s = &self.solver;
         let props_per_decision = s.propagations as f64 / s.decisions.max(1) as f64;
         snap.stats = vec![
-            ("decisions", s.decisions.to_string()),
-            ("propagations", s.propagations.to_string()),
+            ("decisions", format_count(s.decisions)),
+            ("propagations", format_count(s.propagations)),
             ("props/decision", format!("{props_per_decision:.1}")),
-            ("conflicts", s.conflicts.to_string()),
-            ("learned", s.learned.to_string()),
+            ("conflicts", format_count(s.conflicts)),
+            ("learned", format_count(s.learned)),
             ("restarts", s.restarts.to_string()),
             ("trail", format!("{}/{}", s.trail_len(), n)),
+            ("work", format_count(s.work)),
         ];
-        snap.headline = match (self.solver.status, self.finished_in) {
+        snap.headline = match (s.status, self.finished_in) {
             (Status::Sat, Some(d)) => format!("satisfying assignment in {d:.1?}"),
             (Status::Unsat, Some(d)) => format!("proved unsatisfiable in {d:.1?}"),
             _ => self.headline.clone(),
@@ -227,6 +317,7 @@ impl Runner for CdclRunner {
 
 struct WalkSatRunner {
     solver: WalkSat,
+    problem: Problem,
     unsat_series: StridedSeries,
     best_series: StridedSeries,
     last_best: usize,
@@ -241,6 +332,7 @@ impl Runner for WalkSatRunner {
         let mut r = WalkSatRunner {
             last_best: solver.best_unsat,
             solver,
+            problem: params.problem,
             unsat_series: StridedSeries::new(primary),
             best_series: StridedSeries::new(secondary),
             started: Instant::now(),
@@ -271,31 +363,64 @@ impl Runner for WalkSatRunner {
         true
     }
 
+    fn work(&self) -> u64 {
+        self.solver.work
+    }
+
     fn publish(&self, snap: &mut PanelSnapshot) {
         let s = &self.solver;
         let n = s.num_vars();
+        // Flip-recency heat decaying over ~n/4 flips, so only the
+        // currently-contested core glows.
+        let heat_of = |v: usize| -> f32 {
+            if s.last_flip[v] == 0 {
+                return 0.0;
+            }
+            (-((s.flips - s.last_flip[v]) as f32) / (0.25 * n as f32)).exp()
+        };
         snap.cells.clear();
-        for v in 0..n {
-            // Flip-recency heat decaying over ~n/4 flips, so only the
-            // currently-contested core glows.
-            let age = (s.flips - s.last_flip[v]) as f32;
-            let heat = if s.last_flip[v] == 0 {
-                0.0
-            } else {
-                (-age / (0.25 * n as f32)).exp()
-            };
-            snap.cells.push(Cell {
-                val: if s.value(v) { 1 } else { -1 },
-                depth: heat,
-                decision: false,
-            });
+        match self.problem {
+            Problem::Random3Sat { .. } => {
+                snap.cols = 15;
+                snap.palette = Palette::Binary;
+                for v in 0..n {
+                    snap.cells.push(Cell {
+                        val: if s.value(v) { 1 } else { -1 },
+                        depth: heat_of(v),
+                        decision: false,
+                    });
+                }
+            }
+            Problem::Sudoku { .. } => {
+                snap.cols = 9;
+                snap.palette = Palette::Digits;
+                for cell in 0..sudoku::CELLS {
+                    let mut digit = 0i16;
+                    let mut trues = 0;
+                    let mut heat = 0.0f32;
+                    for d in 0..9 {
+                        let v = cell * 9 + d;
+                        heat = heat.max(heat_of(v));
+                        if s.value(v) {
+                            trues += 1;
+                            digit = d as i16 + 1;
+                        }
+                    }
+                    snap.cells.push(Cell {
+                        val: if trues == 1 { digit } else { -2 },
+                        depth: heat,
+                        decision: false,
+                    });
+                }
+            }
         }
         snap.status = if s.solved { PanelStatus::Sat } else { PanelStatus::Running };
         snap.steps = s.flips;
         snap.stats = vec![
-            ("flips", s.flips.to_string()),
+            ("flips", format_count(s.flips)),
             ("unsat clauses", s.unsat_count().to_string()),
             ("best ever", s.best_unsat.to_string()),
+            ("work", format_count(s.work)),
         ];
         snap.headline = match self.finished_in {
             Some(d) => format!("satisfying assignment in {d:.1?}"),
@@ -304,32 +429,48 @@ impl Runner for WalkSatRunner {
     }
 }
 
-fn instance(params: &Params) -> Cnf {
-    random_3sat(params.num_vars, params.ratio, params.instance_seed)
+// --- worker loops ---
+
+const TICK: Duration = Duration::from_millis(8);
+
+/// Shared rebuild handling: returns a fresh runner when the generation
+/// moved.
+fn maybe_rebuild<R: Runner>(
+    control: &Control,
+    my_gen: &mut u64,
+    runner: &mut Option<R>,
+    primary: &SeriesHandle,
+    secondary: &SeriesHandle,
+) -> bool {
+    let generation = control.generation.load(Relaxed);
+    if generation != *my_gen || runner.is_none() {
+        *my_gen = generation;
+        let params = control.params.lock().unwrap().clone();
+        *runner = Some(R::new(&params, primary, secondary));
+        true
+    } else {
+        false
+    }
 }
 
-// --- worker loop ---
-
-fn worker<R: Runner>(
+/// The pacer (CDCL): speed-controlled in steps/s, publishes cumulative
+/// work for the chaser.
+fn pacer_worker<R: Runner>(
     control: Arc<Control>,
     shared: Arc<Mutex<PanelSnapshot>>,
     primary: SeriesHandle,
     secondary: SeriesHandle,
 ) {
-    const TICK: Duration = Duration::from_millis(8);
     let mut my_gen = u64::MAX;
     let mut runner: Option<R> = None;
     let mut running = false;
     let mut carry = 0.0f64;
 
     loop {
-        let generation = control.generation.load(Relaxed);
-        if generation != my_gen || runner.is_none() {
-            my_gen = generation;
-            let params = control.params.lock().unwrap().clone();
-            runner = Some(R::new(&params, &primary, &secondary));
+        if maybe_rebuild(&control, &mut my_gen, &mut runner, &primary, &secondary) {
             running = true;
             carry = 0.0;
+            control.pacer_work.store(pack_work(my_gen, 0), Relaxed);
         }
         let r = runner.as_mut().unwrap();
 
@@ -370,7 +511,51 @@ fn worker<R: Runner>(
             std::thread::sleep(TICK);
         }
 
+        control.pacer_work.store(pack_work(my_gen, r.work()), Relaxed);
         r.publish(&mut shared.lock().unwrap());
+    }
+}
+
+/// The chaser (WalkSAT): steps only while its cumulative work trails the
+/// pacer's, so both solvers spend the same compute budget.
+fn chaser_worker<R: Runner>(
+    control: Arc<Control>,
+    shared: Arc<Mutex<PanelSnapshot>>,
+    primary: SeriesHandle,
+    secondary: SeriesHandle,
+) {
+    let mut my_gen = u64::MAX;
+    let mut runner: Option<R> = None;
+    let mut running = false;
+
+    loop {
+        if maybe_rebuild(&control, &mut my_gen, &mut runner, &primary, &secondary) {
+            running = true;
+        }
+        let r = runner.as_mut().unwrap();
+
+        let mut stepped = 0u32;
+        if running {
+            // Only chase a target published for our generation; a stale
+            // packed value (pacer mid-rebuild) reads as None.
+            let target = unpack_work(control.pacer_work.load(Relaxed), my_gen);
+            if let Some(target) = target {
+                // Bounded batch keeps rebuilds and publishes responsive.
+                while r.work() < target && stepped < 200_000 {
+                    if !r.step() {
+                        running = false;
+                        break;
+                    }
+                    stepped += 1;
+                }
+            }
+        }
+        if stepped > 0 {
+            r.publish(&mut shared.lock().unwrap());
+        } else {
+            r.publish(&mut shared.lock().unwrap());
+            std::thread::sleep(TICK);
+        }
     }
 }
 
@@ -380,22 +565,32 @@ pub struct Panel {
     pub secondary: SeriesHandle,
 }
 
-fn spawn<R: Runner + Send + 'static>(control: &Arc<Control>) -> Panel {
+fn panel() -> (Panel, Arc<Mutex<PanelSnapshot>>, SeriesHandle, SeriesHandle) {
     let shared = Arc::new(Mutex::new(PanelSnapshot::empty()));
     let primary = SeriesHandle::new(Vec::new());
     let secondary = SeriesHandle::new(Vec::new());
-    {
-        let (control, shared) = (control.clone(), shared.clone());
-        let (primary, secondary) = (primary.clone(), secondary.clone());
-        std::thread::spawn(move || worker::<R>(control, shared, primary, secondary));
-    }
-    Panel { shared, primary, secondary }
+    (
+        Panel {
+            shared: shared.clone(),
+            primary: primary.clone(),
+            secondary: secondary.clone(),
+        },
+        shared,
+        primary,
+        secondary,
+    )
 }
 
 pub fn spawn_cdcl(control: &Arc<Control>) -> Panel {
-    spawn::<CdclRunner>(control)
+    let (p, shared, primary, secondary) = panel();
+    let control = control.clone();
+    std::thread::spawn(move || pacer_worker::<CdclRunner>(control, shared, primary, secondary));
+    p
 }
 
 pub fn spawn_walksat(control: &Arc<Control>) -> Panel {
-    spawn::<WalkSatRunner>(control)
+    let (p, shared, primary, secondary) = panel();
+    let control = control.clone();
+    std::thread::spawn(move || chaser_worker::<WalkSatRunner>(control, shared, primary, secondary));
+    p
 }

@@ -21,545 +21,464 @@
 </defs>
 <rect width="100%" height="100%" fill="#09090b"/>
 <text data-node="root.group.0.group.0.heading.0" data-shader="stock::text" x="16.00" y="37.82" font-family="Inter Variable" font-size="16.00" font-weight="600" fill="#fafafa" text-anchor="start">SAT playground</text>
-<text data-node="root.group.0.group.0.text.1" data-shader="stock::text" x="150.61" y="36.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">150 vars · 639 clauses · seed 1</text>
+<text data-node="root.group.0.group.0.text.1" data-shader="stock::text" x="150.61" y="36.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">729 vars · 12018 clauses · seed 1</text>
 <rect data-node="root.group.0.group.0.button[step]" data-shader="stock::rounded_rect" x="1298.15" y="16.00" width="50.55" height="32.00" rx="6.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" filter="url(#shadow-sm)" />
 <text data-node="root.group.0.group.0.button[step]" data-shader="stock::text" x="1323.42" y="37.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#fafafa" text-anchor="middle">Step</text>
 <rect data-node="root.group.0.group.0.button[rerun]" data-shader="stock::rounded_rect" x="1360.70" y="16.00" width="59.36" height="32.00" rx="6.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" filter="url(#shadow-sm)" />
 <text data-node="root.group.0.group.0.button[rerun]" data-shader="stock::text" x="1390.38" y="37.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#fafafa" text-anchor="middle">Rerun</text>
 <rect data-node="root.group.0.group.0.button[reseed]" data-shader="stock::rounded_rect" x="1432.06" y="16.00" width="111.94" height="32.00" rx="6.00" fill="#fafafa" stroke="#fafafa" stroke-width="1.00" filter="url(#shadow-sm)" />
 <text data-node="root.group.0.group.0.button[reseed]" data-shader="stock::text" x="1488.03" y="37.09" font-family="Inter Variable" font-size="14.00" font-weight="600" fill="#18181b" text-anchor="middle">New instance</text>
-<text data-node="root.group.0.group.1.text.0" data-shader="stock::text" x="16.00" y="88.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">ratio</text>
-<rect data-node="root.group.0.group.1.tabs_list.1" data-shader="stock::rounded_rect" x="53.28" y="64.00" width="471.08" height="40.00" rx="8.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" />
-<text data-node="root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:3.0]" data-shader="stock::text" x="133.13" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">easy</text>
-<rect data-node="root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:4.26]" data-shader="stock::rounded_rect" x="212.98" y="68.00" width="151.69" height="32.00" rx="4.00" fill="#27272a" stroke="rgba(39,39,42,0.706)" stroke-width="1.00" />
-<text data-node="root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:4.26]" data-shader="stock::text" x="288.82" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="600" fill="#fafafa" text-anchor="middle">critical</text>
-<text data-node="root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:5.2]" data-shader="stock::text" x="444.52" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">unsat</text>
-<text data-node="root.group.0.group.1.text.3" data-shader="stock::text" x="1019.44" y="88.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">steps/s</text>
-<rect data-node="root.group.0.group.1.tabs_list.4" data-shader="stock::rounded_rect" x="1072.92" y="64.00" width="471.08" height="40.00" rx="8.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" />
-<text data-node="root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:0]" data-shader="stock::text" x="1121.63" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">0</text>
-<text data-node="root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:2]" data-shader="stock::text" x="1215.04" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">2</text>
-<rect data-node="root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:20]" data-shader="stock::rounded_rect" x="1263.75" y="68.00" width="89.42" height="32.00" rx="4.00" fill="#27272a" stroke="rgba(39,39,42,0.706)" stroke-width="1.00" />
-<text data-node="root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:20]" data-shader="stock::text" x="1308.46" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="600" fill="#fafafa" text-anchor="middle">20</text>
-<text data-node="root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:500]" data-shader="stock::text" x="1401.88" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">500</text>
-<text data-node="root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:max]" data-shader="stock::text" x="1495.29" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">∞</text>
+<text data-node="root.group.0.group.1.text.0" data-shader="stock::text" x="16.00" y="88.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">problem</text>
+<rect data-node="root.group.0.group.1.tabs_list.1" data-shader="stock::rounded_rect" x="74.62" y="64.00" width="323.59" height="40.00" rx="8.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" />
+<text data-node="root.group.0.group.1.tabs_list.1.tab_trigger[problem:tab:random]" data-shader="stock::text" x="156.52" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">random 3-SAT</text>
+<path data-node="root.group.0.group.1.tabs_list.1.tab_trigger[problem:tab:sudoku]" data-shader="stock::rounded_rect" d="M 242.42 68.00 H 386.21 A 8.00 8.00 0 0 1 394.21 76.00 V 92.00 A 8.00 8.00 0 0 1 386.21 100.00 H 242.42 A 4.00 4.00 0 0 1 238.42 96.00 V 72.00 A 4.00 4.00 0 0 1 242.42 68.00 Z" fill="#27272a" stroke="rgba(39,39,42,0.706)" stroke-width="1.00" />
+<text data-node="root.group.0.group.1.tabs_list.1.tab_trigger[problem:tab:sudoku]" data-shader="stock::text" x="316.31" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="600" fill="#fafafa" text-anchor="middle">sudoku</text>
+<text data-node="root.group.0.group.1.text.2" data-shader="stock::text" x="410.21" y="88.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">givens</text>
+<rect data-node="root.group.0.group.1.tabs_list.3" data-shader="stock::rounded_rect" x="459.41" y="64.00" width="323.59" height="40.00" rx="8.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" />
+<text data-node="root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:40]" data-shader="stock::text" x="514.67" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">40</text>
+<rect data-node="root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:30]" data-shader="stock::rounded_rect" x="569.94" y="68.00" width="102.53" height="32.00" rx="4.00" fill="#27272a" stroke="rgba(39,39,42,0.706)" stroke-width="1.00" />
+<text data-node="root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:30]" data-shader="stock::text" x="621.20" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="600" fill="#fafafa" text-anchor="middle">30</text>
+<text data-node="root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:25]" data-shader="stock::text" x="727.73" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">25</text>
+<text data-node="root.group.0.group.1.text.5" data-shader="stock::text" x="1130.58" y="88.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">CDCL steps/s</text>
+<rect data-node="root.group.0.group.1.tabs_list.6" data-shader="stock::rounded_rect" x="1220.41" y="64.00" width="323.59" height="40.00" rx="8.00" fill="#27272a" stroke="#27272a" stroke-width="1.00" />
+<text data-node="root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:0]" data-shader="stock::text" x="1254.37" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">0</text>
+<text data-node="root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:2]" data-shader="stock::text" x="1318.29" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">2</text>
+<rect data-node="root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:20]" data-shader="stock::rounded_rect" x="1352.25" y="68.00" width="59.92" height="32.00" rx="4.00" fill="#27272a" stroke="rgba(39,39,42,0.706)" stroke-width="1.00" />
+<text data-node="root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:20]" data-shader="stock::text" x="1382.21" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="600" fill="#fafafa" text-anchor="middle">20</text>
+<text data-node="root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:500]" data-shader="stock::text" x="1446.12" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">500</text>
+<text data-node="root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:max]" data-shader="stock::text" x="1510.04" y="89.09" font-family="Inter Variable" font-size="14.00" font-weight="500" fill="#a1a1aa" text-anchor="middle">∞</text>
 <rect data-node="root.group.0.group.2.card.0" data-shader="stock::rounded_rect" x="16.00" y="120.00" width="756.00" height="824.00" rx="12.00" fill="#09090b" stroke="rgba(39,39,42,0.824)" stroke-width="1.00" filter="url(#shadow-sm)" />
 <text data-node="root.group.0.group.2.card.0.group.0.group.0.heading.0" data-shader="stock::text" x="40.00" y="161.82" font-family="Inter Variable" font-size="16.00" font-weight="600" fill="#fafafa" text-anchor="start">CDCL — deduction</text>
 <rect data-node="root.group.0.group.2.card.0.group.0.group.0.badge.2" data-shader="stock::rounded_rect" x="692.61" y="146.00" width="55.39" height="20.00" rx="10.00" fill="rgba(59,130,246,0.149)" stroke="rgba(59,130,246,0.471)" stroke-width="1.00" />
 <text data-node="root.group.0.group.2.card.0.group.0.group.0.badge.2" data-shader="stock::text" x="720.30" y="160.37" font-family="Inter Variable" font-size="12.00" font-weight="500" fill="#3b82f6" text-anchor="middle">solving</text>
-<text data-node="root.group.0.group.2.card.0.group.0.text.1" data-shader="stock::text" x="40.00" y="188.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">blue true · red false · bright = near root · ring = decision</text>
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.0" data-shader="stock::rounded_rect" x="208.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.1" data-shader="stock::rounded_rect" x="233.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.2" data-shader="stock::rounded_rect" x="258.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.3" data-shader="stock::rounded_rect" x="283.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.4" data-shader="stock::rounded_rect" x="308.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.5" data-shader="stock::rounded_rect" x="333.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.6" data-shader="stock::rounded_rect" x="358.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.7" data-shader="stock::rounded_rect" x="383.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.8" data-shader="stock::rounded_rect" x="408.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.9" data-shader="stock::rounded_rect" x="433.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.10" data-shader="stock::rounded_rect" x="458.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.11" data-shader="stock::rounded_rect" x="483.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.12" data-shader="stock::rounded_rect" x="508.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.13" data-shader="stock::rounded_rect" x="533.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.14" data-shader="stock::rounded_rect" x="558.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.0" data-shader="stock::rounded_rect" x="208.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.1" data-shader="stock::rounded_rect" x="233.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.2" data-shader="stock::rounded_rect" x="258.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.3" data-shader="stock::rounded_rect" x="283.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.4" data-shader="stock::rounded_rect" x="308.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.5" data-shader="stock::rounded_rect" x="333.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.6" data-shader="stock::rounded_rect" x="358.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.7" data-shader="stock::rounded_rect" x="383.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.8" data-shader="stock::rounded_rect" x="408.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.9" data-shader="stock::rounded_rect" x="433.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.10" data-shader="stock::rounded_rect" x="458.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.11" data-shader="stock::rounded_rect" x="483.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.12" data-shader="stock::rounded_rect" x="508.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.13" data-shader="stock::rounded_rect" x="533.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.14" data-shader="stock::rounded_rect" x="558.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2a3c50" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.0" data-shader="stock::rounded_rect" x="208.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.1" data-shader="stock::rounded_rect" x="233.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.2" data-shader="stock::rounded_rect" x="258.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.3" data-shader="stock::rounded_rect" x="283.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.4" data-shader="stock::rounded_rect" x="308.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.5" data-shader="stock::rounded_rect" x="333.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.6" data-shader="stock::rounded_rect" x="358.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.7" data-shader="stock::rounded_rect" x="383.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.8" data-shader="stock::rounded_rect" x="408.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.9" data-shader="stock::rounded_rect" x="433.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.10" data-shader="stock::rounded_rect" x="458.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.11" data-shader="stock::rounded_rect" x="483.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.12" data-shader="stock::rounded_rect" x="508.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.13" data-shader="stock::rounded_rect" x="533.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.14" data-shader="stock::rounded_rect" x="558.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.0" data-shader="stock::rounded_rect" x="208.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.1" data-shader="stock::rounded_rect" x="233.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.2" data-shader="stock::rounded_rect" x="258.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.3" data-shader="stock::rounded_rect" x="283.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.4" data-shader="stock::rounded_rect" x="308.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.5" data-shader="stock::rounded_rect" x="333.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.6" data-shader="stock::rounded_rect" x="358.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.7" data-shader="stock::rounded_rect" x="383.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.8" data-shader="stock::rounded_rect" x="408.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.9" data-shader="stock::rounded_rect" x="433.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.10" data-shader="stock::rounded_rect" x="458.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.11" data-shader="stock::rounded_rect" x="483.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.12" data-shader="stock::rounded_rect" x="508.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.13" data-shader="stock::rounded_rect" x="533.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.14" data-shader="stock::rounded_rect" x="558.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.0" data-shader="stock::rounded_rect" x="208.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.1" data-shader="stock::rounded_rect" x="233.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.2" data-shader="stock::rounded_rect" x="258.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.3" data-shader="stock::rounded_rect" x="283.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.4" data-shader="stock::rounded_rect" x="308.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.5" data-shader="stock::rounded_rect" x="333.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.6" data-shader="stock::rounded_rect" x="358.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.7" data-shader="stock::rounded_rect" x="383.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.8" data-shader="stock::rounded_rect" x="408.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.9" data-shader="stock::rounded_rect" x="433.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.10" data-shader="stock::rounded_rect" x="458.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.11" data-shader="stock::rounded_rect" x="483.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.12" data-shader="stock::rounded_rect" x="508.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.13" data-shader="stock::rounded_rect" x="533.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.14" data-shader="stock::rounded_rect" x="558.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.0" data-shader="stock::rounded_rect" x="208.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.1" data-shader="stock::rounded_rect" x="233.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.2" data-shader="stock::rounded_rect" x="258.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.3" data-shader="stock::rounded_rect" x="283.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.4" data-shader="stock::rounded_rect" x="308.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.5" data-shader="stock::rounded_rect" x="333.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.6" data-shader="stock::rounded_rect" x="358.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.7" data-shader="stock::rounded_rect" x="383.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.8" data-shader="stock::rounded_rect" x="408.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.9" data-shader="stock::rounded_rect" x="433.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.10" data-shader="stock::rounded_rect" x="458.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.11" data-shader="stock::rounded_rect" x="483.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.12" data-shader="stock::rounded_rect" x="508.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.13" data-shader="stock::rounded_rect" x="533.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.14" data-shader="stock::rounded_rect" x="558.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.0" data-shader="stock::rounded_rect" x="208.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.1" data-shader="stock::rounded_rect" x="233.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.2" data-shader="stock::rounded_rect" x="258.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.3" data-shader="stock::rounded_rect" x="283.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.4" data-shader="stock::rounded_rect" x="308.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.5" data-shader="stock::rounded_rect" x="333.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.6" data-shader="stock::rounded_rect" x="358.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.7" data-shader="stock::rounded_rect" x="383.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.8" data-shader="stock::rounded_rect" x="408.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.9" data-shader="stock::rounded_rect" x="433.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.10" data-shader="stock::rounded_rect" x="458.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.11" data-shader="stock::rounded_rect" x="483.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.12" data-shader="stock::rounded_rect" x="508.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.13" data-shader="stock::rounded_rect" x="533.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.14" data-shader="stock::rounded_rect" x="558.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.0" data-shader="stock::rounded_rect" x="208.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.1" data-shader="stock::rounded_rect" x="233.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.2" data-shader="stock::rounded_rect" x="258.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.3" data-shader="stock::rounded_rect" x="283.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.4" data-shader="stock::rounded_rect" x="308.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.5" data-shader="stock::rounded_rect" x="333.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.6" data-shader="stock::rounded_rect" x="358.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.7" data-shader="stock::rounded_rect" x="383.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.8" data-shader="stock::rounded_rect" x="408.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.9" data-shader="stock::rounded_rect" x="433.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.10" data-shader="stock::rounded_rect" x="458.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.11" data-shader="stock::rounded_rect" x="483.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.12" data-shader="stock::rounded_rect" x="508.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.13" data-shader="stock::rounded_rect" x="533.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.14" data-shader="stock::rounded_rect" x="558.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.0" data-shader="stock::rounded_rect" x="208.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.1" data-shader="stock::rounded_rect" x="233.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.2" data-shader="stock::rounded_rect" x="258.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.3" data-shader="stock::rounded_rect" x="283.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.4" data-shader="stock::rounded_rect" x="308.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.5" data-shader="stock::rounded_rect" x="333.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.6" data-shader="stock::rounded_rect" x="358.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.7" data-shader="stock::rounded_rect" x="383.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.8" data-shader="stock::rounded_rect" x="408.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.9" data-shader="stock::rounded_rect" x="433.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.10" data-shader="stock::rounded_rect" x="458.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.11" data-shader="stock::rounded_rect" x="483.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.12" data-shader="stock::rounded_rect" x="508.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.13" data-shader="stock::rounded_rect" x="533.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.14" data-shader="stock::rounded_rect" x="558.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.0" data-shader="stock::rounded_rect" x="208.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.1" data-shader="stock::rounded_rect" x="233.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.2" data-shader="stock::rounded_rect" x="258.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.3" data-shader="stock::rounded_rect" x="283.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.4" data-shader="stock::rounded_rect" x="308.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2a3c50" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.5" data-shader="stock::rounded_rect" x="333.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.6" data-shader="stock::rounded_rect" x="358.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.7" data-shader="stock::rounded_rect" x="383.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.8" data-shader="stock::rounded_rect" x="408.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.9" data-shader="stock::rounded_rect" x="433.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#262624" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.10" data-shader="stock::rounded_rect" x="458.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#523433" stroke="rgba(255,255,255,0.667)" stroke-width="1.50" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.11" data-shader="stock::rounded_rect" x="483.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#693d3b" stroke="rgba(255,255,255,0.667)" stroke-width="1.50" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.12" data-shader="stock::rounded_rect" x="508.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2f5480" stroke="rgba(255,255,255,0.667)" stroke-width="1.50" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.13" data-shader="stock::rounded_rect" x="533.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#316098" stroke="rgba(255,255,255,0.667)" stroke-width="1.50" />
-<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.14" data-shader="stock::rounded_rect" x="558.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#336cb0" stroke="rgba(255,255,255,0.667)" stroke-width="1.50" />
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.text.0" data-shader="stock::text" x="40.00" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">decisions</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.text.1" data-shader="stock::text" x="97.96" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">5</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.1.text.0" data-shader="stock::text" x="122.64" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">propagations</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.1.text.1" data-shader="stock::text" x="201.26" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">2</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.2.text.0" data-shader="stock::text" x="225.94" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">props/decision</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.2.text.1" data-shader="stock::text" x="314.44" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0.4</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.3.text.0" data-shader="stock::text" x="356.48" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">conflicts</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.3.text.1" data-shader="stock::text" x="408.87" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.4.text.0" data-shader="stock::text" x="433.55" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">learned</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.4.text.1" data-shader="stock::text" x="480.45" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.5.text.0" data-shader="stock::text" x="505.13" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">restarts</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.5.text.1" data-shader="stock::text" x="552.34" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.6.text.0" data-shader="stock::text" x="577.02" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">trail</text>
-<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.6.text.1" data-shader="stock::text" x="602.02" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">7/150</text>
-<text data-node="root.group.0.group.2.card.0.group.1.text.2" data-shader="stock::text" x="40.00" y="520.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#a1a1aa" text-anchor="start">unit propagation implied 1</text>
-<clipPath id="clip-192"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-192)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.0" data-shader="stock::rounded_rect" x="164.03" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<text data-node="root.group.0.group.2.card.0.group.0.text.1" data-shader="stock::text" x="40.00" y="188.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">hue = digit · bright = near root · ring = guessed cell</text>
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.0" data-shader="stock::rounded_rect" x="220.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#1a8c64" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.1" data-shader="stock::rounded_rect" x="259.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.2" data-shader="stock::rounded_rect" x="298.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#057505" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.3" data-shader="stock::rounded_rect" x="337.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#8076cb" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.4" data-shader="stock::rounded_rect" x="376.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.5" data-shader="stock::rounded_rect" x="415.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#be5125" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.6" data-shader="stock::rounded_rect" x="454.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#ba4a73" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.7" data-shader="stock::rounded_rect" x="493.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#c95d5c" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.8" data-shader="stock::rounded_rect" x="532.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#3678c8" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.0" data-shader="stock::rounded_rect" x="220.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#508d94" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.1" data-shader="stock::rounded_rect" x="259.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.2" data-shader="stock::rounded_rect" x="298.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.3" data-shader="stock::rounded_rect" x="337.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.4" data-shader="stock::rounded_rect" x="376.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.5" data-shader="stock::rounded_rect" x="415.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.6" data-shader="stock::rounded_rect" x="454.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.7" data-shader="stock::rounded_rect" x="493.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.8" data-shader="stock::rounded_rect" x="532.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.0" data-shader="stock::rounded_rect" x="220.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.1" data-shader="stock::rounded_rect" x="259.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.2" data-shader="stock::rounded_rect" x="298.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.3" data-shader="stock::rounded_rect" x="337.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.4" data-shader="stock::rounded_rect" x="376.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#b07605" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.5" data-shader="stock::rounded_rect" x="415.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#3678c8" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.6" data-shader="stock::rounded_rect" x="454.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#be5125" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.7" data-shader="stock::rounded_rect" x="493.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.8" data-shader="stock::rounded_rect" x="532.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.0" data-shader="stock::rounded_rect" x="220.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.1" data-shader="stock::rounded_rect" x="259.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.2" data-shader="stock::rounded_rect" x="298.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#ba4a73" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.3" data-shader="stock::rounded_rect" x="337.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.4" data-shader="stock::rounded_rect" x="376.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.5" data-shader="stock::rounded_rect" x="415.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.6" data-shader="stock::rounded_rect" x="454.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.7" data-shader="stock::rounded_rect" x="493.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.8" data-shader="stock::rounded_rect" x="532.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.0" data-shader="stock::rounded_rect" x="220.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#be5125" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.1" data-shader="stock::rounded_rect" x="259.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.2" data-shader="stock::rounded_rect" x="298.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.3" data-shader="stock::rounded_rect" x="337.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.4" data-shader="stock::rounded_rect" x="376.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#8076cb" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.5" data-shader="stock::rounded_rect" x="415.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#057505" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.6" data-shader="stock::rounded_rect" x="454.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.7" data-shader="stock::rounded_rect" x="493.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#b07605" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.8" data-shader="stock::rounded_rect" x="532.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.0" data-shader="stock::rounded_rect" x="220.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#057505" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.1" data-shader="stock::rounded_rect" x="259.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.2" data-shader="stock::rounded_rect" x="298.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.3" data-shader="stock::rounded_rect" x="337.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#508d94" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.4" data-shader="stock::rounded_rect" x="376.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#1a8c64" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.5" data-shader="stock::rounded_rect" x="415.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.6" data-shader="stock::rounded_rect" x="454.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.7" data-shader="stock::rounded_rect" x="493.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#3678c8" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.8" data-shader="stock::rounded_rect" x="532.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.0" data-shader="stock::rounded_rect" x="220.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.1" data-shader="stock::rounded_rect" x="259.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#1a8c64" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.2" data-shader="stock::rounded_rect" x="298.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.3" data-shader="stock::rounded_rect" x="337.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.4" data-shader="stock::rounded_rect" x="376.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#3678c8" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.5" data-shader="stock::rounded_rect" x="415.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.6" data-shader="stock::rounded_rect" x="454.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.7" data-shader="stock::rounded_rect" x="493.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.8" data-shader="stock::rounded_rect" x="532.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#057505" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.0" data-shader="stock::rounded_rect" x="220.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.1" data-shader="stock::rounded_rect" x="259.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.2" data-shader="stock::rounded_rect" x="298.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.3" data-shader="stock::rounded_rect" x="337.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.4" data-shader="stock::rounded_rect" x="376.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.5" data-shader="stock::rounded_rect" x="415.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.6" data-shader="stock::rounded_rect" x="454.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#b07605" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.7" data-shader="stock::rounded_rect" x="493.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#ba4a73" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.8" data-shader="stock::rounded_rect" x="532.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.0" data-shader="stock::rounded_rect" x="220.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#b07605" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.1" data-shader="stock::rounded_rect" x="259.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#057505" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.2" data-shader="stock::rounded_rect" x="298.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.3" data-shader="stock::rounded_rect" x="337.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#ba4a73" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.4" data-shader="stock::rounded_rect" x="376.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#be5125" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.5" data-shader="stock::rounded_rect" x="415.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.6" data-shader="stock::rounded_rect" x="454.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.7" data-shader="stock::rounded_rect" x="493.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#262624" />
+<rect data-node="root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.8" data-shader="stock::rounded_rect" x="532.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#c95d5c" />
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.0.text.0" data-shader="stock::text" x="40.00" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">decisions</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.0.text.1" data-shader="stock::text" x="97.96" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.1.text.0" data-shader="stock::text" x="122.64" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">propagations</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.1.text.1" data-shader="stock::text" x="201.26" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">238</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.2.text.0" data-shader="stock::text" x="243.30" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">props/decision</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.2.text.1" data-shader="stock::text" x="331.80" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">238.0</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.3.text.0" data-shader="stock::text" x="391.20" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">conflicts</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.3.text.1" data-shader="stock::text" x="443.59" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.4.text.0" data-shader="stock::text" x="468.27" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">learned</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.4.text.1" data-shader="stock::text" x="515.17" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.5.text.0" data-shader="stock::text" x="539.85" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">restarts</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.0.group.5.text.1" data-shader="stock::text" x="587.06" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">0</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.1.group.0.text.0" data-shader="stock::text" x="40.00" y="614.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">trail</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.1.group.0.text.1" data-shader="stock::text" x="64.99" y="613.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">268/729</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.1.group.1.text.0" data-shader="stock::text" x="141.75" y="614.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">work</text>
+<text data-node="root.group.0.group.2.card.0.group.1.group.1.group.1.group.1.text.1" data-shader="stock::text" x="173.84" y="613.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">352</text>
+<text data-node="root.group.0.group.2.card.0.group.1.text.2" data-shader="stock::text" x="40.00" y="645.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#a1a1aa" text-anchor="start">unit propagation implied 18</text>
+<clipPath id="clip-130"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-130)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.0" data-shader="stock::rounded_rect" x="109.82" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-193"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-193)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.1" data-shader="stock::rounded_rect" x="272.46" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-131"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-131)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.1" data-shader="stock::rounded_rect" x="169.45" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-194"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-194)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.2" data-shader="stock::rounded_rect" x="380.89" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-132"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-132)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.2" data-shader="stock::rounded_rect" x="229.09" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-195"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-195)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.3" data-shader="stock::rounded_rect" x="489.32" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-133"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-133)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.3" data-shader="stock::rounded_rect" x="288.73" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-196"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-196)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.4" data-shader="stock::rounded_rect" x="597.75" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-134"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-134)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.4" data-shader="stock::rounded_rect" x="348.36" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-197"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-197)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.5" data-shader="stock::rounded_rect" x="706.18" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-135"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-135)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.5" data-shader="stock::rounded_rect" x="408.00" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-198"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-198)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.0" data-shader="stock::rounded_rect" x="80.00" y="876.41" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-136"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-136)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.6" data-shader="stock::rounded_rect" x="467.64" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-199"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-199)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.1" data-shader="stock::rounded_rect" x="80.00" y="824.44" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-137"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-137)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.7" data-shader="stock::rounded_rect" x="527.27" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-200"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-200)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.2" data-shader="stock::rounded_rect" x="80.00" y="772.47" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-138"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-138)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.8" data-shader="stock::rounded_rect" x="586.91" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-201"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-201)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.3" data-shader="stock::rounded_rect" x="80.00" y="720.50" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-139"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-139)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.9" data-shader="stock::rounded_rect" x="646.55" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-202"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-202)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.4" data-shader="stock::rounded_rect" x="80.00" y="668.53" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-140"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-140)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.10" data-shader="stock::rounded_rect" x="706.18" y="674.00" width="1.00" height="218.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-203"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-203)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.5" data-shader="stock::rounded_rect" x="80.00" y="616.56" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-141"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-141)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.0" data-shader="stock::rounded_rect" x="80.00" y="889.64" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-204"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-204)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.6" data-shader="stock::rounded_rect" x="80.00" y="564.59" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-142"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-142)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.1" data-shader="stock::rounded_rect" x="80.00" y="842.45" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-205"><rect x="80.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-205)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11]" data-kind="scene3d" x="80.00" y="549.00" width="656.00" height="343.00" fill="none" stroke="gray" stroke-dasharray="4 3"/>
-<text x="86.00" y="565.00" font-size="11" fill="gray">3D scene</text>
+<clipPath id="clip-143"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-143)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.2" data-shader="stock::rounded_rect" x="80.00" y="795.27" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-206"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-206)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.0" data-shader="stock::text" x="164.03" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2</text>
+<clipPath id="clip-144"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-144)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.3" data-shader="stock::rounded_rect" x="80.00" y="748.08" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-207"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-207)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.1" data-shader="stock::text" x="272.46" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">4</text>
+<clipPath id="clip-145"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-145)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.4" data-shader="stock::rounded_rect" x="80.00" y="700.90" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-208"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-208)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.2" data-shader="stock::text" x="380.89" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">6</text>
+<clipPath id="clip-146"><rect x="80.00" y="674.00" width="656.00" height="218.00"/></clipPath><g clip-path="url(#clip-146)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11]" data-kind="scene3d" x="80.00" y="674.00" width="656.00" height="218.00" fill="none" stroke="gray" stroke-dasharray="4 3"/>
+<text x="86.00" y="690.00" font-size="11" fill="gray">3D scene</text>
 </g>
-<clipPath id="clip-209"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-209)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.3" data-shader="stock::text" x="489.32" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">8</text>
+<clipPath id="clip-147"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-147)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.0" data-shader="stock::text" x="109.82" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">1</text>
 </g>
-<clipPath id="clip-210"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-210)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.4" data-shader="stock::text" x="597.75" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">10</text>
+<clipPath id="clip-148"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-148)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.1" data-shader="stock::text" x="169.45" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2</text>
 </g>
-<clipPath id="clip-211"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-211)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.5" data-shader="stock::text" x="706.18" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">12</text>
+<clipPath id="clip-149"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-149)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.2" data-shader="stock::text" x="229.09" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">3</text>
 </g>
-<clipPath id="clip-212"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-212)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.0" data-shader="stock::text" x="71.76" y="880.41" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">1</text>
+<clipPath id="clip-150"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-150)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.3" data-shader="stock::text" x="288.73" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">4</text>
 </g>
-<clipPath id="clip-213"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-213)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.1" data-shader="stock::text" x="70.65" y="828.44" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2</text>
+<clipPath id="clip-151"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-151)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.4" data-shader="stock::text" x="348.36" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">5</text>
 </g>
-<clipPath id="clip-214"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-214)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.2" data-shader="stock::text" x="70.60" y="776.47" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">3</text>
+<clipPath id="clip-152"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-152)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.5" data-shader="stock::text" x="408.00" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">6</text>
 </g>
-<clipPath id="clip-215"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-215)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.3" data-shader="stock::text" x="70.45" y="724.50" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">4</text>
+<clipPath id="clip-153"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-153)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.6" data-shader="stock::text" x="467.64" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">7</text>
 </g>
-<clipPath id="clip-216"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-216)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.4" data-shader="stock::text" x="70.74" y="672.53" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">5</text>
+<clipPath id="clip-154"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-154)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.7" data-shader="stock::text" x="527.27" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">8</text>
 </g>
-<clipPath id="clip-217"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-217)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.5" data-shader="stock::text" x="70.59" y="620.56" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">6</text>
+<clipPath id="clip-155"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-155)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.8" data-shader="stock::text" x="586.91" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">9</text>
 </g>
-<clipPath id="clip-218"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-218)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.6" data-shader="stock::text" x="70.89" y="568.59" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">7</text>
+<clipPath id="clip-156"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-156)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.9" data-shader="stock::text" x="646.55" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">10</text>
 </g>
-<clipPath id="clip-219"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-219)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend" data-shader="stock::rounded_rect" x="646.67" y="557.00" width="81.33" height="50.00" rx="5.00" fill="rgba(9,9,11,0.922)" stroke="#27272a" stroke-width="1.00" />
+<clipPath id="clip-157"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-157)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.10" data-shader="stock::text" x="706.18" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">11</text>
 </g>
-<clipPath id="clip-220"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-220)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.0" data-shader="stock::rounded_rect" x="653.67" y="568.50" width="9.00" height="9.00" rx="0.00" fill="#9085e9" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-158"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-158)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.0" data-shader="stock::text" x="67.27" y="893.64" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">50</text>
 </g>
-<clipPath id="clip-221"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-221)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-lb.0" data-shader="stock::text" x="694.84" y="577.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">trail depth</text>
+<clipPath id="clip-159"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-159)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.1" data-shader="stock::text" x="64.82" y="846.46" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">100</text>
 </g>
-<clipPath id="clip-222"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-222)">
-<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.1" data-shader="stock::rounded_rect" x="653.67" y="586.50" width="9.00" height="9.00" rx="0.00" fill="#e66767" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-160"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-160)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.2" data-shader="stock::text" x="65.03" y="799.27" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">150</text>
 </g>
-<clipPath id="clip-223"><rect x="40.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-223)">
-<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-lb.1" data-shader="stock::text" x="690.85" y="595.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">conflicts</text>
+<clipPath id="clip-161"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-161)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.3" data-shader="stock::text" x="63.71" y="752.08" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">200</text>
+</g>
+<clipPath id="clip-162"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-162)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.4" data-shader="stock::text" x="63.91" y="704.90" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">250</text>
+</g>
+<clipPath id="clip-163"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-163)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend" data-shader="stock::rounded_rect" x="646.67" y="682.00" width="81.33" height="50.00" rx="5.00" fill="rgba(9,9,11,0.922)" stroke="#27272a" stroke-width="1.00" />
+</g>
+<clipPath id="clip-164"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-164)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.0" data-shader="stock::rounded_rect" x="653.67" y="693.50" width="9.00" height="9.00" rx="0.00" fill="#9085e9" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+</g>
+<clipPath id="clip-165"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-165)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-lb.0" data-shader="stock::text" x="694.84" y="702.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">trail depth</text>
+</g>
+<clipPath id="clip-166"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-166)">
+<rect data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.1" data-shader="stock::rounded_rect" x="653.67" y="711.50" width="9.00" height="9.00" rx="0.00" fill="#e66767" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+</g>
+<clipPath id="clip-167"><rect x="40.00" y="664.00" width="708.00" height="256.00"/></clipPath><g clip-path="url(#clip-167)">
+<text data-node="root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-lb.1" data-shader="stock::text" x="690.85" y="720.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">conflicts</text>
 </g>
 <rect data-node="root.group.0.group.2.card.1" data-shader="stock::rounded_rect" x="788.00" y="120.00" width="756.00" height="824.00" rx="12.00" fill="#09090b" stroke="rgba(39,39,42,0.824)" stroke-width="1.00" filter="url(#shadow-sm)" />
 <text data-node="root.group.0.group.2.card.1.group.0.group.0.heading.0" data-shader="stock::text" x="812.00" y="161.82" font-family="Inter Variable" font-size="16.00" font-weight="600" fill="#fafafa" text-anchor="start">WalkSAT — stochastic local search</text>
 <rect data-node="root.group.0.group.2.card.1.group.0.group.0.badge.2" data-shader="stock::rounded_rect" x="1464.61" y="146.00" width="55.39" height="20.00" rx="10.00" fill="rgba(59,130,246,0.149)" stroke="rgba(59,130,246,0.471)" stroke-width="1.00" />
 <text data-node="root.group.0.group.2.card.1.group.0.group.0.badge.2" data-shader="stock::text" x="1492.30" y="160.37" font-family="Inter Variable" font-size="12.00" font-weight="500" fill="#3b82f6" text-anchor="middle">solving</text>
-<text data-node="root.group.0.group.2.card.1.group.0.text.1" data-shader="stock::text" x="812.00" y="188.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">blue true · red false · warm glow = recently flipped</text>
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.0" data-shader="stock::rounded_rect" x="980.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#b6750f" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#ae7c15" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="216.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.0" data-shader="stock::rounded_rect" x="980.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="241.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.0" data-shader="stock::rounded_rect" x="980.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="266.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.0" data-shader="stock::rounded_rect" x="980.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#b27113" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="291.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.0" data-shader="stock::rounded_rect" x="980.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="316.00" width="22.00" height="22.00" rx="4.00" fill="#ba780c" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.0" data-shader="stock::rounded_rect" x="980.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#987426" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="341.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.0" data-shader="stock::rounded_rect" x="980.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#957328" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="366.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.0" data-shader="stock::rounded_rect" x="980.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="391.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.0" data-shader="stock::rounded_rect" x="980.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#9e7621" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="416.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.0" data-shader="stock::rounded_rect" x="980.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.1" data-shader="stock::rounded_rect" x="1005.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.2" data-shader="stock::rounded_rect" x="1030.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.3" data-shader="stock::rounded_rect" x="1055.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.4" data-shader="stock::rounded_rect" x="1080.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.5" data-shader="stock::rounded_rect" x="1105.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#a7791a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.6" data-shader="stock::rounded_rect" x="1130.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.7" data-shader="stock::rounded_rect" x="1155.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.8" data-shader="stock::rounded_rect" x="1180.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.9" data-shader="stock::rounded_rect" x="1205.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#ae6d17" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.10" data-shader="stock::rounded_rect" x="1230.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#bd7b09" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.11" data-shader="stock::rounded_rect" x="1255.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.12" data-shader="stock::rounded_rect" x="1280.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#2e517a" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.13" data-shader="stock::rounded_rect" x="1305.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#b57410" />
-<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.14" data-shader="stock::rounded_rect" x="1330.00" y="441.00" width="22.00" height="22.00" rx="4.00" fill="#7c4342" />
-<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.text.0" data-shader="stock::text" x="812.00" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">flips</text>
-<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.text.1" data-shader="stock::text" x="839.94" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">11</text>
-<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.1.text.0" data-shader="stock::text" x="873.30" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">unsat clauses</text>
-<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.1.text.1" data-shader="stock::text" x="955.11" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">62</text>
-<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.2.text.0" data-shader="stock::text" x="988.47" y="489.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">best ever</text>
-<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.2.text.1" data-shader="stock::text" x="1045.24" y="488.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">62</text>
-<text data-node="root.group.0.group.2.card.1.group.1.text.2" data-shader="stock::text" x="812.00" y="520.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#a1a1aa" text-anchor="start">flipping — cannot prove UNSAT, only stumble on SAT</text>
-<clipPath id="clip-386"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-386)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.0" data-shader="stock::rounded_rect" x="881.82" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<text data-node="root.group.0.group.2.card.1.group.0.text.1" data-shader="stock::text" x="812.00" y="188.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">locked to CDCL's compute · hue = settled digit · gray = unsettled · glow = flipped</text>
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.0" data-shader="stock::rounded_rect" x="992.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#a1a19b" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="216.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.0" data-shader="stock::rounded_rect" x="992.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#864645" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#9d9d97" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="255.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.0" data-shader="stock::rounded_rect" x="992.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="294.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.0" data-shader="stock::rounded_rect" x="992.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="333.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.0" data-shader="stock::rounded_rect" x="992.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#9f9f99" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="372.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.0" data-shader="stock::rounded_rect" x="992.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="411.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.0" data-shader="stock::rounded_rect" x="992.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#a1a19b" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#9e9e98" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="450.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.0" data-shader="stock::rounded_rect" x="992.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#9e9e98" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="489.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.0" data-shader="stock::rounded_rect" x="992.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.1" data-shader="stock::rounded_rect" x="1031.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.2" data-shader="stock::rounded_rect" x="1070.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.3" data-shader="stock::rounded_rect" x="1109.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.4" data-shader="stock::rounded_rect" x="1148.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.5" data-shader="stock::rounded_rect" x="1187.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#9f9f99" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.6" data-shader="stock::rounded_rect" x="1226.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.7" data-shader="stock::rounded_rect" x="1265.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#383835" />
+<rect data-node="root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.8" data-shader="stock::rounded_rect" x="1304.00" y="528.00" width="36.00" height="36.00" rx="4.00" fill="#a0a09a" />
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.0.text.0" data-shader="stock::text" x="812.00" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">flips</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.0.text.1" data-shader="stock::text" x="839.94" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">8</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.1.text.0" data-shader="stock::text" x="864.62" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">unsat clauses</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.1.text.1" data-shader="stock::text" x="946.43" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">2784</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.2.text.0" data-shader="stock::text" x="997.15" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">best ever</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.2.text.1" data-shader="stock::text" x="1053.92" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">2784</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.3.text.0" data-shader="stock::text" x="1104.64" y="590.37" font-family="Inter Variable" font-size="12.00" font-weight="400" fill="#a1a1aa" text-anchor="start">work</text>
+<text data-node="root.group.0.group.2.card.1.group.1.group.1.group.0.group.3.text.1" data-shader="stock::text" x="1136.73" y="589.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#fafafa" text-anchor="start">353</text>
+<text data-node="root.group.0.group.2.card.1.group.1.text.2" data-shader="stock::text" x="812.00" y="621.02" font-family="JetBrains Mono" font-size="14.00" font-weight="400" fill="#a1a1aa" text-anchor="start">flipping — cannot prove UNSAT, only stumble on SAT</text>
+<clipPath id="clip-263"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-263)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.0" data-shader="stock::rounded_rect" x="881.82" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-387"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-387)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.1" data-shader="stock::rounded_rect" x="981.21" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-264"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-264)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.1" data-shader="stock::rounded_rect" x="956.36" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-388"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-388)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.2" data-shader="stock::rounded_rect" x="1080.61" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-265"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-265)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.2" data-shader="stock::rounded_rect" x="1030.91" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-389"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-389)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.3" data-shader="stock::rounded_rect" x="1180.00" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-266"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-266)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.3" data-shader="stock::rounded_rect" x="1105.45" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-390"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-390)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.4" data-shader="stock::rounded_rect" x="1279.39" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-267"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-267)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.4" data-shader="stock::rounded_rect" x="1180.00" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-391"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-391)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.5" data-shader="stock::rounded_rect" x="1378.79" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-268"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-268)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.5" data-shader="stock::rounded_rect" x="1254.55" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-392"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-392)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.6" data-shader="stock::rounded_rect" x="1478.18" y="549.00" width="1.00" height="343.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-269"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-269)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.6" data-shader="stock::rounded_rect" x="1329.09" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-393"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-393)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.0" data-shader="stock::rounded_rect" x="852.00" y="862.85" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-270"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-270)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.7" data-shader="stock::rounded_rect" x="1403.64" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-394"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-394)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.1" data-shader="stock::rounded_rect" x="852.00" y="795.07" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-271"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-271)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.8" data-shader="stock::rounded_rect" x="1478.18" y="650.00" width="1.00" height="242.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-395"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-395)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.2" data-shader="stock::rounded_rect" x="852.00" y="727.28" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-272"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-272)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.0" data-shader="stock::rounded_rect" x="852.00" y="887.77" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-396"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-396)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.3" data-shader="stock::rounded_rect" x="852.00" y="659.49" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-273"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-273)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.1" data-shader="stock::rounded_rect" x="852.00" y="853.92" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-397"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-397)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.4" data-shader="stock::rounded_rect" x="852.00" y="591.71" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-274"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-274)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.2" data-shader="stock::rounded_rect" x="852.00" y="820.08" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-398"><rect x="852.00" y="549.00" width="656.00" height="343.00"/></clipPath><g clip-path="url(#clip-398)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11]" data-kind="scene3d" x="852.00" y="549.00" width="656.00" height="343.00" fill="none" stroke="gray" stroke-dasharray="4 3"/>
-<text x="858.00" y="565.00" font-size="11" fill="gray">3D scene</text>
+<clipPath id="clip-275"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-275)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.3" data-shader="stock::rounded_rect" x="852.00" y="786.23" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-399"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-399)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.0" data-shader="stock::text" x="881.82" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">0</text>
+<clipPath id="clip-276"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-276)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.4" data-shader="stock::rounded_rect" x="852.00" y="752.38" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-400"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-400)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.1" data-shader="stock::text" x="981.21" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2</text>
+<clipPath id="clip-277"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-277)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.5" data-shader="stock::rounded_rect" x="852.00" y="718.54" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-401"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-401)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.2" data-shader="stock::text" x="1080.61" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">4</text>
+<clipPath id="clip-278"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-278)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.6" data-shader="stock::rounded_rect" x="852.00" y="684.69" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-402"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-402)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.3" data-shader="stock::text" x="1180.00" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">6</text>
+<clipPath id="clip-279"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-279)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.7" data-shader="stock::rounded_rect" x="852.00" y="650.85" width="656.00" height="1.00" rx="0.00" fill="rgba(39,39,42,0.702)" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
 </g>
-<clipPath id="clip-403"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-403)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.4" data-shader="stock::text" x="1279.39" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">8</text>
+<clipPath id="clip-280"><rect x="852.00" y="650.00" width="656.00" height="242.00"/></clipPath><g clip-path="url(#clip-280)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8]" data-kind="scene3d" x="852.00" y="650.00" width="656.00" height="242.00" fill="none" stroke="gray" stroke-dasharray="4 3"/>
+<text x="858.00" y="666.00" font-size="11" fill="gray">3D scene</text>
 </g>
-<clipPath id="clip-404"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-404)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.5" data-shader="stock::text" x="1378.79" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">10</text>
+<clipPath id="clip-281"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-281)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.0" data-shader="stock::text" x="881.82" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">0</text>
 </g>
-<clipPath id="clip-405"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-405)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.6" data-shader="stock::text" x="1478.18" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">12</text>
+<clipPath id="clip-282"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-282)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.1" data-shader="stock::text" x="956.36" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">1</text>
 </g>
-<clipPath id="clip-406"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-406)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.0" data-shader="stock::text" x="839.12" y="866.85" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">60</text>
+<clipPath id="clip-283"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-283)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.2" data-shader="stock::text" x="1030.91" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2</text>
 </g>
-<clipPath id="clip-407"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-407)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.1" data-shader="stock::text" x="839.33" y="799.07" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">65</text>
+<clipPath id="clip-284"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-284)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.3" data-shader="stock::text" x="1105.45" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">3</text>
 </g>
-<clipPath id="clip-408"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-408)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.2" data-shader="stock::text" x="839.50" y="731.28" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">70</text>
+<clipPath id="clip-285"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-285)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.4" data-shader="stock::text" x="1180.00" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">4</text>
 </g>
-<clipPath id="clip-409"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-409)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.3" data-shader="stock::text" x="839.68" y="663.49" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">75</text>
+<clipPath id="clip-286"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-286)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.5" data-shader="stock::text" x="1254.55" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">5</text>
 </g>
-<clipPath id="clip-410"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-410)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.4" data-shader="stock::text" x="839.13" y="595.71" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">80</text>
+<clipPath id="clip-287"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-287)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.6" data-shader="stock::text" x="1329.09" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">6</text>
 </g>
-<clipPath id="clip-411"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-411)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend" data-shader="stock::rounded_rect" x="1399.67" y="557.00" width="100.33" height="50.00" rx="5.00" fill="rgba(9,9,11,0.922)" stroke="#27272a" stroke-width="1.00" />
+<clipPath id="clip-288"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-288)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.7" data-shader="stock::text" x="1403.64" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">7</text>
 </g>
-<clipPath id="clip-412"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-412)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-sw.0" data-shader="stock::rounded_rect" x="1406.67" y="568.50" width="9.00" height="9.00" rx="0.00" fill="#199e70" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-289"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-289)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.8" data-shader="stock::text" x="1478.18" y="900.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">8</text>
 </g>
-<clipPath id="clip-413"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-413)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-lb.0" data-shader="stock::text" x="1457.33" y="577.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">unsat clauses</text>
+<clipPath id="clip-290"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-290)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.0" data-shader="stock::text" x="832.74" y="891.77" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2780</text>
 </g>
-<clipPath id="clip-414"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-414)">
-<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-sw.1" data-shader="stock::rounded_rect" x="1406.67" y="586.50" width="9.00" height="9.00" rx="0.00" fill="#898781" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+<clipPath id="clip-291"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-291)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.1" data-shader="stock::text" x="832.30" y="857.92" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2800</text>
 </g>
-<clipPath id="clip-415"><rect x="812.00" y="539.00" width="708.00" height="381.00"/></clipPath><g clip-path="url(#clip-415)">
-<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-lb.1" data-shader="stock::text" x="1445.85" y="595.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">best ever</text>
+<clipPath id="clip-292"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-292)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.2" data-shader="stock::text" x="832.42" y="824.08" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2820</text>
+</g>
+<clipPath id="clip-293"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-293)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.3" data-shader="stock::text" x="832.22" y="790.23" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2840</text>
+</g>
+<clipPath id="clip-294"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-294)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.4" data-shader="stock::text" x="832.36" y="756.39" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2860</text>
+</g>
+<clipPath id="clip-295"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-295)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.5" data-shader="stock::text" x="832.37" y="722.54" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2880</text>
+</g>
+<clipPath id="clip-296"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-296)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.6" data-shader="stock::text" x="832.30" y="688.69" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2900</text>
+</g>
+<clipPath id="clip-297"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-297)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.7" data-shader="stock::text" x="832.41" y="654.85" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#a1a1aa" text-anchor="middle">2920</text>
+</g>
+<clipPath id="clip-298"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-298)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend" data-shader="stock::rounded_rect" x="1399.67" y="658.00" width="100.33" height="50.00" rx="5.00" fill="rgba(9,9,11,0.922)" stroke="#27272a" stroke-width="1.00" />
+</g>
+<clipPath id="clip-299"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-299)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-sw.0" data-shader="stock::rounded_rect" x="1406.67" y="669.50" width="9.00" height="9.00" rx="0.00" fill="#199e70" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+</g>
+<clipPath id="clip-300"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-300)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-lb.0" data-shader="stock::text" x="1457.33" y="678.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">unsat clauses</text>
+</g>
+<clipPath id="clip-301"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-301)">
+<rect data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-sw.1" data-shader="stock::rounded_rect" x="1406.67" y="687.50" width="9.00" height="9.00" rx="0.00" fill="#898781" stroke="rgba(0,0,0,0.000)" stroke-width="0.00" />
+</g>
+<clipPath id="clip-302"><rect x="812.00" y="640.00" width="708.00" height="280.00"/></clipPath><g clip-path="url(#clip-302)">
+<text data-node="root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-lb.1" data-shader="stock::text" x="1445.85" y="696.00" font-family="Inter Variable" font-size="11.00" font-weight="400" fill="#fafafa" text-anchor="middle">best ever</text>
 </g>
 </svg>

@@ -1,418 +1,305 @@
-stock::rounded_rect  used 342 times
+stock::rounded_rect  used 214 times
   root.group.0.group.0.button[step] fill=secondary inner_rect=(1298.15,16.00,50.55,32.00) radii=(6.00,6.00,6.00,6.00) radius=6.00 shadow=2.00 stroke=border stroke_width=1.00 surface_role=2.00
   root.group.0.group.0.button[rerun] fill=secondary inner_rect=(1360.70,16.00,59.36,32.00) radii=(6.00,6.00,6.00,6.00) radius=6.00 shadow=2.00 stroke=border stroke_width=1.00 surface_role=2.00
   root.group.0.group.0.button[reseed] fill=primary inner_rect=(1432.06,16.00,111.94,32.00) radii=(6.00,6.00,6.00,6.00) radius=6.00 shadow=2.00 stroke=primary stroke_width=1.00 surface_role=2.00
-  root.group.0.group.1.tabs_list.1 fill=muted inner_rect=(53.28,64.00,471.08,40.00) radii=(8.00,8.00,8.00,8.00) radius=8.00 stroke=border stroke_width=1.00 surface_role=0.00
-  root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:4.26] fill=accent inner_rect=(212.98,68.00,151.69,32.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 shadow=0.00 stroke=border stroke_width=1.00 surface_role=6.00
-  root.group.0.group.1.tabs_list.4 fill=muted inner_rect=(1072.92,64.00,471.08,40.00) radii=(8.00,8.00,8.00,8.00) radius=8.00 stroke=border stroke_width=1.00 surface_role=0.00
-  root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:20] fill=accent inner_rect=(1263.75,68.00,89.42,32.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 shadow=0.00 stroke=border stroke_width=1.00 surface_role=6.00
+  root.group.0.group.1.tabs_list.1 fill=muted inner_rect=(74.62,64.00,323.59,40.00) radii=(8.00,8.00,8.00,8.00) radius=8.00 stroke=border stroke_width=1.00 surface_role=0.00
+  root.group.0.group.1.tabs_list.1.tab_trigger[problem:tab:sudoku] fill=accent inner_rect=(238.42,68.00,155.79,32.00) radii=(4.00,8.00,8.00,4.00) radius=8.00 shadow=0.00 stroke=border stroke_width=1.00 surface_role=6.00
+  root.group.0.group.1.tabs_list.3 fill=muted inner_rect=(459.41,64.00,323.59,40.00) radii=(8.00,8.00,8.00,8.00) radius=8.00 stroke=border stroke_width=1.00 surface_role=0.00
+  root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:30] fill=accent inner_rect=(569.94,68.00,102.53,32.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 shadow=0.00 stroke=border stroke_width=1.00 surface_role=6.00
+  root.group.0.group.1.tabs_list.6 fill=muted inner_rect=(1220.41,64.00,323.59,40.00) radii=(8.00,8.00,8.00,8.00) radius=8.00 stroke=border stroke_width=1.00 surface_role=0.00
+  root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:20] fill=accent inner_rect=(1352.25,68.00,59.92,32.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 shadow=0.00 stroke=border stroke_width=1.00 surface_role=6.00
   root.group.0.group.2.card.0 fill=card inner_rect=(16.00,120.00,756.00,824.00) radii=(12.00,12.00,12.00,12.00) radius=12.00 shadow=4.00 stroke=border stroke_width=1.00 surface_role=1.00
   root.group.0.group.2.card.0.group.0.group.0.badge.2 fill=info inner_rect=(692.61,146.00,55.39,20.00) radii=(999.00,999.00,999.00,999.00) radius=999.00 stroke=info stroke_width=1.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.14 fill=rgba(0.16470589,0.23529412,0.3137255,1) inner_rect=(558.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(308.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.10 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(458.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.11 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(483.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.12 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(508.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.13 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(533.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.14 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(558.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(208.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(233.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(258.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(283.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.4 fill=rgba(0.16470589,0.23529412,0.3137255,1) inner_rect=(308.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(333.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(358.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(383.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(408.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.9 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(433.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.10 fill=rgba(0.32156864,0.20392157,0.2,1) inner_rect=(458.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 stroke=rgba(1,1,1,0.6666667) stroke_width=1.50 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.11 fill=rgba(0.4117647,0.23921569,0.23137255,1) inner_rect=(483.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 stroke=rgba(1,1,1,0.6666667) stroke_width=1.50 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.12 fill=rgba(0.18431373,0.32941177,0.5019608,1) inner_rect=(508.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 stroke=rgba(1,1,1,0.6666667) stroke_width=1.50 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.13 fill=rgba(0.19215687,0.3764706,0.59607846,1) inner_rect=(533.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 stroke=rgba(1,1,1,0.6666667) stroke_width=1.50 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.group.0.group.1.group.9.cell.14 fill=rgba(0.2,0.42352942,0.6901961,1) inner_rect=(558.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 stroke=rgba(1,1,1,0.6666667) stroke_width=1.50 surface_role=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.0 fill=border inner_rect=(164.03,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.1 fill=border inner_rect=(272.46,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.2 fill=border inner_rect=(380.89,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.3 fill=border inner_rect=(489.32,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.4 fill=border inner_rect=(597.75,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.5 fill=border inner_rect=(706.18,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.0 fill=border inner_rect=(80.00,876.41,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.1 fill=border inner_rect=(80.00,824.44,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.2 fill=border inner_rect=(80.00,772.47,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.3 fill=border inner_rect=(80.00,720.50,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.4 fill=border inner_rect=(80.00,668.53,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.5 fill=border inner_rect=(80.00,616.56,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.6 fill=border inner_rect=(80.00,564.59,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend fill=popover inner_rect=(646.67,557.00,81.33,50.00) radius=5.00 stroke=border stroke_width=1.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.0 fill=rgba(0.5647059,0.52156866,0.9137255,1) inner_rect=(653.67,568.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.1 fill=rgba(0.9019608,0.40392157,0.40392157,1) inner_rect=(653.67,586.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.0 fill=rgba(0.101960786,0.54901963,0.39215687,1) inner_rect=(220.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.2 fill=rgba(0.019607844,0.45882353,0.019607844,1) inner_rect=(298.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.3 fill=rgba(0.5019608,0.4627451,0.79607844,1) inner_rect=(337.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(376.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.5 fill=rgba(0.74509805,0.31764707,0.14509805,1) inner_rect=(415.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.6 fill=rgba(0.7294118,0.2901961,0.4509804,1) inner_rect=(454.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.7 fill=rgba(0.7882353,0.3647059,0.36078432,1) inner_rect=(493.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.0.cell.8 fill=rgba(0.21176471,0.47058824,0.78431374,1) inner_rect=(532.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.0 fill=rgba(0.3137255,0.5529412,0.5803922,1) inner_rect=(220.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(337.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(376.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(415.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(454.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(493.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.1.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(532.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(220.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(337.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.4 fill=rgba(0.6901961,0.4627451,0.019607844,1) inner_rect=(376.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.5 fill=rgba(0.21176471,0.47058824,0.78431374,1) inner_rect=(415.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.6 fill=rgba(0.74509805,0.31764707,0.14509805,1) inner_rect=(454.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(493.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.2.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(532.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(220.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.2 fill=rgba(0.7294118,0.2901961,0.4509804,1) inner_rect=(298.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(337.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(376.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(415.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(454.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(493.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.3.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(532.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.0 fill=rgba(0.74509805,0.31764707,0.14509805,1) inner_rect=(220.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(337.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.4 fill=rgba(0.5019608,0.4627451,0.79607844,1) inner_rect=(376.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.5 fill=rgba(0.019607844,0.45882353,0.019607844,1) inner_rect=(415.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(454.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.7 fill=rgba(0.6901961,0.4627451,0.019607844,1) inner_rect=(493.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.4.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(532.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.0 fill=rgba(0.019607844,0.45882353,0.019607844,1) inner_rect=(220.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.3 fill=rgba(0.3137255,0.5529412,0.5803922,1) inner_rect=(337.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.4 fill=rgba(0.101960786,0.54901963,0.39215687,1) inner_rect=(376.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(415.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(454.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.7 fill=rgba(0.21176471,0.47058824,0.78431374,1) inner_rect=(493.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.5.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(532.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(220.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.1 fill=rgba(0.101960786,0.54901963,0.39215687,1) inner_rect=(259.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(337.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.4 fill=rgba(0.21176471,0.47058824,0.78431374,1) inner_rect=(376.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(415.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(454.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(493.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.6.cell.8 fill=rgba(0.019607844,0.45882353,0.019607844,1) inner_rect=(532.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.0 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(220.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.1 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(259.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.3 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(337.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.4 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(376.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(415.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.6 fill=rgba(0.6901961,0.4627451,0.019607844,1) inner_rect=(454.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.7 fill=rgba(0.7294118,0.2901961,0.4509804,1) inner_rect=(493.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.7.cell.8 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(532.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.0 fill=rgba(0.6901961,0.4627451,0.019607844,1) inner_rect=(220.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.1 fill=rgba(0.019607844,0.45882353,0.019607844,1) inner_rect=(259.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.2 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(298.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.3 fill=rgba(0.7294118,0.2901961,0.4509804,1) inner_rect=(337.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.4 fill=rgba(0.74509805,0.31764707,0.14509805,1) inner_rect=(376.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.5 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(415.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.6 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(454.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.7 fill=rgba(0.14901961,0.14901961,0.14117648,1) inner_rect=(493.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.group.0.group.1.group.8.cell.8 fill=rgba(0.7882353,0.3647059,0.36078432,1) inner_rect=(532.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.0 fill=border inner_rect=(109.82,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.1 fill=border inner_rect=(169.45,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.2 fill=border inner_rect=(229.09,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.3 fill=border inner_rect=(288.73,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.4 fill=border inner_rect=(348.36,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.5 fill=border inner_rect=(408.00,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.6 fill=border inner_rect=(467.64,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.7 fill=border inner_rect=(527.27,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.8 fill=border inner_rect=(586.91,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.9 fill=border inner_rect=(646.55,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-x.10 fill=border inner_rect=(706.18,674.00,1.00,218.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.0 fill=border inner_rect=(80.00,889.64,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.1 fill=border inner_rect=(80.00,842.45,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.2 fill=border inner_rect=(80.00,795.27,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.3 fill=border inner_rect=(80.00,748.08,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].grid-y.4 fill=border inner_rect=(80.00,700.90,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend fill=popover inner_rect=(646.67,682.00,81.33,50.00) radius=5.00 stroke=border stroke_width=1.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.0 fill=rgba(0.5647059,0.52156866,0.9137255,1) inner_rect=(653.67,693.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-sw.1 fill=rgba(0.9019608,0.40392157,0.40392157,1) inner_rect=(653.67,711.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
   root.group.0.group.2.card.1 fill=card inner_rect=(788.00,120.00,756.00,824.00) radii=(12.00,12.00,12.00,12.00) radius=12.00 shadow=4.00 stroke=border stroke_width=1.00 surface_role=1.00
   root.group.0.group.2.card.1.group.0.group.0.badge.2 fill=info inner_rect=(1464.61,146.00,55.39,20.00) radii=(999.00,999.00,999.00,999.00) radius=999.00 stroke=info stroke_width=1.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.0 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(980.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.1 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1005.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.2 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1030.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.3 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1055.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.4 fill=rgba(0.7137255,0.45882353,0.05882353,1) inner_rect=(1080.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.5 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1105.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.7 fill=rgba(0.68235296,0.4862745,0.08235294,1) inner_rect=(1155.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.8 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1180.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.9 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1205.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.10 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1230.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.11 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1255.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.12 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1280.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.13 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1305.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.14 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1330.00,216.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.0 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(980.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.1 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1005.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.2 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1030.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.3 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1055.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.4 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1080.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.5 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1105.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.7 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1155.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.8 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1180.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.9 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1205.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.10 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1230.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.11 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1255.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.13 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1305.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.14 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1330.00,241.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.0 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(980.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.1 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1005.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.2 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1030.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.3 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1055.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.4 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1080.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.5 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1105.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.7 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1155.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.8 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1180.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.9 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1205.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.10 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1230.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.11 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1255.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.13 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1305.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.14 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1330.00,266.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.0 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(980.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.1 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1005.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.2 fill=rgba(0.69803923,0.44313726,0.07450981,1) inner_rect=(1030.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.3 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1055.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.4 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1080.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.5 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1105.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.7 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1155.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.8 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1180.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.9 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1205.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.10 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1230.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.11 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1255.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.12 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1280.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.13 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1305.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.14 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1330.00,291.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.0 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(980.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.1 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1005.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.2 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1030.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.3 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1055.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.4 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1080.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.5 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1105.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.6 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1130.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.7 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1155.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.8 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1180.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.9 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1205.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.10 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1230.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.11 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1255.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.13 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1305.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.14 fill=rgba(0.7294118,0.47058824,0.047058824,1) inner_rect=(1330.00,316.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.0 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(980.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.1 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1005.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.2 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1030.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.3 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1055.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.4 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1080.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.5 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1105.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.7 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1155.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.8 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1180.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.9 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1205.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.10 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1230.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.11 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1255.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.12 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1280.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.13 fill=rgba(0.59607846,0.45490196,0.14901961,1) inner_rect=(1305.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.14 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1330.00,341.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.0 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(980.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.1 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1005.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.2 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1030.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.3 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1055.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.4 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1080.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.5 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1105.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.7 fill=rgba(0.58431375,0.4509804,0.15686275,1) inner_rect=(1155.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.8 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1180.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.9 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1205.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.10 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1230.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.11 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1255.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.13 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1305.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.14 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1330.00,366.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.0 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(980.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.1 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1005.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.2 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1030.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.3 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1055.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.4 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1080.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.5 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1105.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.7 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1155.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.8 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1180.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.9 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1205.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.10 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1230.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.11 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1255.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.13 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1305.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.14 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1330.00,391.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.0 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(980.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.1 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1005.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.2 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1030.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.3 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1055.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.4 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1080.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.5 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1105.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.6 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1130.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.7 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1155.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.8 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1180.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.9 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1205.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.10 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1230.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.11 fill=rgba(0.61960787,0.4627451,0.12941177,1) inner_rect=(1255.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.13 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1305.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.14 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1330.00,416.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.0 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(980.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.1 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1005.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.2 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1030.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.3 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1055.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.4 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1080.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.5 fill=rgba(0.654902,0.4745098,0.101960786,1) inner_rect=(1105.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.6 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1130.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.7 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1155.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.8 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1180.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.9 fill=rgba(0.68235296,0.42745098,0.09019608,1) inner_rect=(1205.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.10 fill=rgba(0.7411765,0.48235294,0.03529412,1) inner_rect=(1230.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.11 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1255.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.12 fill=rgba(0.18039216,0.31764707,0.47843137,1) inner_rect=(1280.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.13 fill=rgba(0.70980394,0.45490196,0.0627451,1) inner_rect=(1305.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.group.0.group.1.group.9.cell.14 fill=rgba(0.4862745,0.2627451,0.25882354,1) inner_rect=(1330.00,441.00,22.00,22.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.0 fill=border inner_rect=(881.82,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.1 fill=border inner_rect=(981.21,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.2 fill=border inner_rect=(1080.61,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.3 fill=border inner_rect=(1180.00,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.4 fill=border inner_rect=(1279.39,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.5 fill=border inner_rect=(1378.79,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-x.6 fill=border inner_rect=(1478.18,549.00,1.00,343.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.0 fill=border inner_rect=(852.00,862.85,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.1 fill=border inner_rect=(852.00,795.07,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.2 fill=border inner_rect=(852.00,727.28,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.3 fill=border inner_rect=(852.00,659.49,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].grid-y.4 fill=border inner_rect=(852.00,591.71,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend fill=popover inner_rect=(1399.67,557.00,100.33,50.00) radius=5.00 stroke=border stroke_width=1.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-sw.0 fill=rgba(0.09803922,0.61960787,0.4392157,1) inner_rect=(1406.67,568.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-sw.1 fill=rgba(0.5372549,0.5294118,0.5058824,1) inner_rect=(1406.67,586.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.4 fill=rgba(0.6313726,0.6313726,0.60784316,1) inner_rect=(1148.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.0.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,216.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.0 fill=rgba(0.5254902,0.27450982,0.27058825,1) inner_rect=(992.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.6 fill=rgba(0.6156863,0.6156863,0.5921569,1) inner_rect=(1226.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.1.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,255.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.2.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,294.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.3.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,333.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.1 fill=rgba(0.62352943,0.62352943,0.6,1) inner_rect=(1031.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.4.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,372.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.5.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,411.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.1 fill=rgba(0.6313726,0.6313726,0.60784316,1) inner_rect=(1031.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.3 fill=rgba(0.61960787,0.61960787,0.59607846,1) inner_rect=(1109.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.5 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1187.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.6.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,450.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.5 fill=rgba(0.61960787,0.61960787,0.59607846,1) inner_rect=(1187.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.7.cell.8 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1304.00,489.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.0 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(992.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.1 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1031.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.2 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1070.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.3 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1109.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.4 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1148.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.5 fill=rgba(0.62352943,0.62352943,0.6,1) inner_rect=(1187.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.6 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1226.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.7 fill=rgba(0.21960784,0.21960784,0.20784314,1) inner_rect=(1265.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.group.0.group.1.group.8.cell.8 fill=rgba(0.627451,0.627451,0.6039216,1) inner_rect=(1304.00,528.00,36.00,36.00) radii=(4.00,4.00,4.00,4.00) radius=4.00 surface_role=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.0 fill=border inner_rect=(881.82,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.1 fill=border inner_rect=(956.36,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.2 fill=border inner_rect=(1030.91,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.3 fill=border inner_rect=(1105.45,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.4 fill=border inner_rect=(1180.00,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.5 fill=border inner_rect=(1254.55,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.6 fill=border inner_rect=(1329.09,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.7 fill=border inner_rect=(1403.64,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-x.8 fill=border inner_rect=(1478.18,650.00,1.00,242.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.0 fill=border inner_rect=(852.00,887.77,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.1 fill=border inner_rect=(852.00,853.92,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.2 fill=border inner_rect=(852.00,820.08,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.3 fill=border inner_rect=(852.00,786.23,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.4 fill=border inner_rect=(852.00,752.38,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.5 fill=border inner_rect=(852.00,718.54,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.6 fill=border inner_rect=(852.00,684.69,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].grid-y.7 fill=border inner_rect=(852.00,650.85,656.00,1.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend fill=popover inner_rect=(1399.67,658.00,100.33,50.00) radius=5.00 stroke=border stroke_width=1.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-sw.0 fill=rgba(0.09803922,0.61960787,0.4392157,1) inner_rect=(1406.67,669.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-sw.1 fill=rgba(0.5372549,0.5294118,0.5058824,1) inner_rect=(1406.67,687.50,9.00,9.00) radius=0.00 stroke=rgba(0,0,0,0) stroke_width=0.00
 
-stock::text  used 72 times
+stock::text  used 87 times
   root.group.0.group.0.heading.0 text="SAT playground" color=foreground size=16.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.0.text.1 text="150 vars · 639 clauses · see…" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.0.text.1 text="729 vars · 12018 clauses · s…" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
   root.group.0.group.0.button[step] text="Step" color=secondary-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
   root.group.0.group.0.button[rerun] text="Rerun" color=secondary-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
   root.group.0.group.0.button[reseed] text="New instance" color=primary-foreground size=14.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.text.0 text="ratio" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:3.0] text="easy" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:4.26] text="critical" color=accent-foreground size=14.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.tabs_list.1.tab_trigger[ratio:tab:5.2] text="unsat" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.text.3 text="steps/s" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:0] text="0" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:2] text="2" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:20] text="20" color=accent-foreground size=14.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:500] text="500" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.1.tabs_list.4.tab_trigger[speed:tab:max] text="∞" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.text.0 text="problem" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.1.tabs_list.1.tab_trigger[problem:tab:random] text="random 3-SAT" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.1.tab_trigger[problem:tab:sudoku] text="sudoku" color=accent-foreground size=14.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.text.2 text="givens" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:40] text="40" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:30] text="30" color=accent-foreground size=14.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.3.tab_trigger[givens:tab:25] text="25" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.text.5 text="CDCL steps/s" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:0] text="0" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:2] text="2" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:20] text="20" color=accent-foreground size=14.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:500] text="500" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.1.tabs_list.6.tab_trigger[speed:tab:max] text="∞" color=muted-foreground size=14.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
   root.group.0.group.2.card.0.group.0.group.0.heading.0 text="CDCL — deduction" color=foreground size=16.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Start
   root.group.0.group.2.card.0.group.0.group.0.badge.2 text="solving" color=info size=12.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.0.text.1 text="blue true · red false · brig…" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.0.text.0 text="decisions" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.0.text.1 text="5" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.1.text.0 text="propagations" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.1.text.1 text="2" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.2.text.0 text="props/decision" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.2.text.1 text="0.4" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.3.text.0 text="conflicts" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.3.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.4.text.0 text="learned" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.4.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.5.text.0 text="restarts" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.5.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.6.text.0 text="trail" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.group.1.group.6.text.1 text="7/150" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.text.2 text="unit propagation implied 1" color=muted-foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.0 text="2" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.1 text="4" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.2 text="6" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.3 text="8" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.4 text="10" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.5 text="12" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.0 text="1" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.1 text="2" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.2 text="3" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.3 text="4" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.4 text="5" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.5 text="6" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.6 text="7" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.0.text.1 text="hue = digit · bright = near …" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.0.text.0 text="decisions" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.0.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.1.text.0 text="propagations" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.1.text.1 text="238" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.2.text.0 text="props/decision" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.2.text.1 text="238.0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.3.text.0 text="conflicts" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.3.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.4.text.0 text="learned" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.4.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.5.text.0 text="restarts" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.0.group.5.text.1 text="0" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.1.group.0.text.0 text="trail" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.1.group.0.text.1 text="268/729" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.1.group.1.text.0 text="work" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.group.1.group.1.group.1.text.1 text="352" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.text.2 text="unit propagation implied 18" color=muted-foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.0 text="1" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.1 text="2" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.2 text="3" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.3 text="4" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.4 text="5" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.5 text="6" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.6 text="7" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.7 text="8" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.8 text="9" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.9 text="10" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].xtick.10 text="11" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.0 text="50" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.1 text="100" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.2 text="150" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.3 text="200" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].ytick.4 text="250" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
   root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-lb.0 text="trail depth" color=popover-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
   root.group.0.group.2.card.0.group.1.plot[plot-cdcl@11].legend-lb.1 text="conflicts" color=popover-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
   root.group.0.group.2.card.1.group.0.group.0.heading.0 text="WalkSAT — stochastic local s…" color=foreground size=16.0 family=Inter weight=Semibold mono=false wrap=NoWrap anchor=Start
   root.group.0.group.2.card.1.group.0.group.0.badge.2 text="solving" color=info size=12.0 family=Inter weight=Medium mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.0.text.1 text="blue true · red false · warm…" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.group.1.group.0.text.0 text="flips" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.group.1.group.0.text.1 text="11" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.group.1.group.1.text.0 text="unsat clauses" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.group.1.group.1.text.1 text="62" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.group.1.group.2.text.0 text="best ever" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.group.1.group.2.text.1 text="62" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.0.text.1 text="locked to CDCL's compute · h…" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.0.text.0 text="flips" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.0.text.1 text="8" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.1.text.0 text="unsat clauses" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.1.text.1 text="2784" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.2.text.0 text="best ever" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.2.text.1 text="2784" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.3.text.0 text="work" color=muted-foreground size=12.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Start
+  root.group.0.group.2.card.1.group.1.group.1.group.0.group.3.text.1 text="353" color=foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
   root.group.0.group.2.card.1.group.1.text.2 text="flipping — cannot prove UNSA…" color=muted-foreground size=14.0 family=Inter weight=Regular mono=true wrap=NoWrap anchor=Start
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.0 text="0" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.1 text="2" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.2 text="4" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.3 text="6" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.4 text="8" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.5 text="10" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].xtick.6 text="12" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.0 text="60" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.1 text="65" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.2 text="70" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.3 text="75" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].ytick.4 text="80" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-lb.0 text="unsat clauses" color=popover-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
-  root.group.0.group.2.card.1.group.1.plot[plot-walksat@11].legend-lb.1 text="best ever" color=popover-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.0 text="0" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.1 text="1" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.2 text="2" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.3 text="3" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.4 text="4" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.5 text="5" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.6 text="6" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.7 text="7" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].xtick.8 text="8" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.0 text="2780" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.1 text="2800" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.2 text="2820" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.3 text="2840" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.4 text="2860" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.5 text="2880" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.6 text="2900" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].ytick.7 text="2920" color=muted-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-lb.0 text="unsat clauses" color=popover-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
+  root.group.0.group.2.card.1.group.1.plot[plot-walksat@8].legend-lb.1 text="best ever" color=popover-foreground size=11.0 family=Inter weight=Regular mono=false wrap=NoWrap anchor=Middle
 
