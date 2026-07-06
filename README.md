@@ -4,6 +4,11 @@ Two solvers race on the same instance, side by side, so you can watch
 *structure exploitation* (CDCL) against *stochastic local search*
 (WalkSAT — the mlx86-style loop, minus the temperature schedule).
 
+![CDCL vs WalkSAT on a critical random 3-SAT instance](docs/random3sat.png)
+
+Built with [damascene](https://crates.io/crates/damascene-core) for the UI
+(retained-mode grids, live plots, headless SVG review render).
+
 ```
 cargo run                    # the app (random 3-SAT)
 cargo run -- --sudoku        # start on the sudoku problem
@@ -43,6 +48,12 @@ propagations (props/decision in the hundreds — nearly pure deduction,
 watch the givens cascade fill the grid at level 0), while WalkSAT at
 10x the work budget still has ~50 violated clauses. The givens tabs
 (40/30/25) trade propagation depth for search.
+
+![Sudoku: CDCL fills the grid by deduction while WalkSAT stays unsettled](docs/sudoku.png)
+
+Left: CDCL's grid, filled by unit propagation off the givens (hundreds
+of propagations, zero decisions). Right: WalkSAT at the same compute,
+most cells still gray — no single digit has settled.
 
 ## What to watch
 

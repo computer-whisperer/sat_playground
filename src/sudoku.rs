@@ -124,10 +124,10 @@ pub fn encode(p: &Puzzle) -> Cnf {
 #[cfg_attr(not(test), allow(dead_code))]
 pub fn decode(value_of: impl Fn(usize) -> Option<bool>) -> [u8; CELLS] {
     let mut grid = [0u8; CELLS];
-    for cell in 0..CELLS {
+    for (cell, slot) in grid.iter_mut().enumerate() {
         for d in 0..9 {
             if value_of(var(cell, d)) == Some(true) {
-                grid[cell] = d as u8 + 1;
+                *slot = d as u8 + 1;
                 break;
             }
         }

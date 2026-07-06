@@ -421,7 +421,9 @@ fn new_app() -> SatApp {
 /// damascene no-window review loop.
 fn review() -> Result<(), Box<dyn std::error::Error>> {
     let mut app = new_app();
-    std::thread::sleep(Duration::from_millis(600)); // let the workers publish
+    // Let the workers run a while so the plots carry real trajectories — a
+    // representative frame, not the empty first tick.
+    std::thread::sleep(Duration::from_millis(2500));
     app.before_build();
     let theme = app.theme();
     let viewport = Rect::new(0.0, 0.0, 1560.0, 960.0);
@@ -497,7 +499,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         return review();
     }
     if std::env::args().any(|a| a == "--race") {
-        let seed = std::env::args().last().and_then(|s| s.parse().ok()).unwrap_or(1);
+        let seed = std::env::args().next_back().and_then(|s| s.parse().ok()).unwrap_or(1);
         race(Problem::Random3Sat { ratio: 4.26 }, seed);
         race(Problem::Sudoku { givens: 30 }, seed);
         return Ok(());

@@ -2,6 +2,7 @@
 name = "sat_playground"
 version = "0.1.0"
 edition = "2024"
+description = "CDCL vs WalkSAT, racing side by side at equal compute work — a live visualization"
 
 [dependencies]
 damascene-core = "0.4.5"

@@ -167,7 +167,7 @@ impl StridedSeries {
     }
     fn push(&mut self, x: u64, value: f64) {
         self.calls += 1;
-        if self.calls % self.stride != 0 {
+        if !self.calls.is_multiple_of(self.stride) {
             return;
         }
         self.handle.append(&[Sample::new(x as f64, value)]);
